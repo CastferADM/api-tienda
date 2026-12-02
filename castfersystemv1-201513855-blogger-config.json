@@ -2,12 +2,12 @@
   "status": "0",
   "message": "Éxito (Bridge V3 + Smart API)",
   "pagina_url": "https://cast-fer.blogspot.com",
-  "pagina_logo": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&amp;fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
+  "pagina_logo": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
   "pagina_tienda": {
     "tienda_id": "CASTFER",
     "descripcion": "Distribuidora mayorista de Indumentaria y Lencería importada al mejor precio y calidad",
-    "logo_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&amp;fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
-    "vcard_url": "https://script.google.com/macros/s/AKfycbxw0K2xeU6quzBcJLDbg6IOVWKx7XlmdsANjVTJdzW-kbPJ3H2Tz6bxgfMZ1zU6aZfxRw/exec?firstName=CASTFER&lastName=BRYAN%20COLQUE&email=castfer2498%40gmail.com&cellPhone=1132264462&workPhone=1150055119&address=Bacacay%202946&org=CASTFER&title=Administrador&birthday=20200602&url=%7B%22Url%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%7D&image=%7B%22Url%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%7D&note=Ventas%20y%20servicios.%20Atenci%C3%B3n%20de%20lunes%20a%20viernes%2C%2010%3A00%20a%2018%3A00%20hs%20y%20s%C3%A1bados%20hasta%20las%2014%3A00%20hs.",
+    "logo_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
+    "vcard_url": "https://script.google.com/macros/s/AKfycbxw0K2xeU6quzBcJLDbg6IOVWKx7XlmdsANjVTJdzW-kbPJ3H2Tz6bxgfMZ1zU6aZfxRw/exec?firstName=CASTFER&lastName=BRYAN%20COLQUE&email=castfer2498%40gmail.com&cellPhone=1166746787&workPhone=1150055119&address=Bacacay%202946&org=CASTFER&title=Administrador&birthday=20200602&url=%7B%22Url%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%7D&image=%7B%22Url%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%7D&note=Ventas%20y%20servicios.%20Atenci%C3%B3n%20de%20lunes%20a%20viernes%2C%2010%3A00%20a%2018%3A00%20hs%20y%20s%C3%A1bados%20hasta%20las%2014%3A00%20hs.",
     "correo": "castfer2498@gmail.com",
     "telefono": "1166746787",
     "direccion": "Bacacay 2946",
@@ -16,7 +16,7 @@
       "apertura": "07:00:00",
       "cierre": "23:00:00"
     },
-    "compra_minima": 4,
+    "compra_minima": "4",
     "redes_sociales": {
       "facebook": "https://facebook.com/100038029245417",
       "instagram": "https://Instagram.com/cf.castfer",
@@ -2320,7 +2320,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "94",
+                  "valor": "88",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -2447,7 +2447,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "94"
+                          "stock": "88"
                         }
                       ]
                     }
@@ -3112,7 +3112,7 @@
                   "fuente": "IA_Gemini",
                   "rol": "PORTADA",
                   "orden": 1,
-                  "fecha_carga": "2026-11-30T15:46:18.279Z"
+                  "fecha_carga": "2026-12-02T09:24:53.286Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=1GIEH-7nhpN0mFxL3H60g-DC1fkVqXjpU&sz=s1600-rw",
@@ -3123,7 +3123,7 @@
                   "fuente": "IA_Gemini",
                   "rol": "GALERIA",
                   "orden": 2,
-                  "fecha_carga": "2026-11-30T15:46:18.279Z"
+                  "fecha_carga": "2026-12-02T09:24:53.286Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=1pElzTQ3iDhmgq3NX0zFpm7f-PMmoudU1&sz=s1600-rw",
@@ -3134,7 +3134,7 @@
                   "fuente": "IA_Gemini",
                   "rol": "GALERIA",
                   "orden": 3,
-                  "fecha_carga": "2026-11-30T15:46:18.279Z"
+                  "fecha_carga": "2026-12-02T09:24:53.286Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=1s3NVKqtdG5ZYLiXQJ9w96fwcwFCL25ed&sz=s1600-rw",
@@ -3145,7 +3145,7 @@
                   "fuente": "IA_Gemini",
                   "rol": "GALERIA",
                   "orden": 4,
-                  "fecha_carga": "2026-11-30T15:46:18.279Z"
+                  "fecha_carga": "2026-12-02T09:24:53.286Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=1rAwlKr7Al3Wiui8pfDpSrWJGtFIDhZXg&sz=s1600-rw",
@@ -3156,7 +3156,7 @@
                   "fuente": "Sistema Web",
                   "rol": "GALERIA",
                   "orden": 5,
-                  "fecha_carga": "2026-11-30T15:46:18.279Z"
+                  "fecha_carga": "2026-12-02T09:24:53.286Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=18yMlVIBn0RXT-whQkjfKcPgw5d08B_OO&sz=s1600-rw",
@@ -3167,7 +3167,18 @@
                   "fuente": "Sistema Web",
                   "rol": "GALERIA",
                   "orden": 6,
-                  "fecha_carga": "2026-11-30T15:46:18.279Z"
+                  "fecha_carga": "2026-12-02T09:24:53.286Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1QD8lKo6nMea_e_ZWPsG_hcBqH6Pe6FjF&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1QD8lKo6nMea_e_ZWPsG_hcBqH6Pe6FjF&sz=s600-rw",
+                  "archivo_id": "1QD8lKo6nMea_e_ZWPsG_hcBqH6Pe6FjF",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 25,
+                  "fecha_carga": "2026-12-02T09:24:53.286Z"
                 }
               ],
               "variedad": [
@@ -5986,7 +5997,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "49",
+                  "valor": "48",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -6025,7 +6036,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "49"
+                          "stock": "48"
                         }
                       ]
                     }
@@ -6554,10 +6565,10 @@
                   "url": "https://drive.google.com/thumbnail?id=1DEeSUBa8Jv_FhXe5xJ3sdwxv47iJi1sk&sz=s1600-rw",
                   "thumbnail_url": "https://drive.google.com/thumbnail?id=1DEeSUBa8Jv_FhXe5xJ3sdwxv47iJi1sk&sz=s600-rw",
                   "archivo_id": "1DEeSUBa8Jv_FhXe5xJ3sdwxv47iJi1sk",
-                  "portada": true,
+                  "portada": false,
                   "tipo": "imagen",
                   "fuente": "Sistema Web",
-                  "rol": "PORTADA",
+                  "rol": "GALERIA",
                   "orden": 1,
                   "fecha_carga": "2026-12-02T09:12:31.343Z"
                 },
@@ -6609,10 +6620,10 @@
                   "url": "https://drive.google.com/thumbnail?id=18LtGtg1ias7EjRCdeNz6upPw6E7vZPvu&sz=s1600-rw",
                   "thumbnail_url": "https://drive.google.com/thumbnail?id=18LtGtg1ias7EjRCdeNz6upPw6E7vZPvu&sz=s600-rw",
                   "archivo_id": "18LtGtg1ias7EjRCdeNz6upPw6E7vZPvu",
-                  "portada": false,
+                  "portada": true,
                   "tipo": "imagen",
                   "fuente": "Sistema Web",
-                  "rol": "GALERIA",
+                  "rol": "PORTADA",
                   "orden": 6,
                   "fecha_carga": "2026-12-02T09:12:31.343Z"
                 }
@@ -8131,7 +8142,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "128",
+                  "valor": "127",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -8164,7 +8175,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "128"
+                          "stock": "127"
                         }
                       ]
                     }
@@ -9668,7 +9679,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "101",
+                  "valor": "100",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -9718,7 +9729,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "101"
+                          "stock": "100"
                         }
                       ]
                     }
@@ -28254,7 +28265,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "187",
+                  "valor": "186",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -28315,7 +28326,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "187"
+                          "stock": "186"
                         }
                       ]
                     }
@@ -28332,7 +28343,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "187"
+                          "stock": "186"
                         }
                       ]
                     }
@@ -28349,7 +28360,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "187"
+                          "stock": "186"
                         }
                       ]
                     }
@@ -36025,9 +36036,70 @@
               "guia_talles_img": "",
               "imagen": [
                 {
-                  "url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "thumbnail_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "portada": true
+                  "url": "https://drive.google.com/thumbnail?id=1cbJ_FO4iKGXtvdSmLlUQmkTHn0Qc_yfr&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1cbJ_FO4iKGXtvdSmLlUQmkTHn0Qc_yfr&sz=s600-rw",
+                  "archivo_id": "1cbJ_FO4iKGXtvdSmLlUQmkTHn0Qc_yfr",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-02T09:30:13.365Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1PL3C7BUaLnVyfyjJ6OV1jtl5oq2eiQiN&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1PL3C7BUaLnVyfyjJ6OV1jtl5oq2eiQiN&sz=s600-rw",
+                  "archivo_id": "1PL3C7BUaLnVyfyjJ6OV1jtl5oq2eiQiN",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-02T09:30:13.365Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1WugEB9NbubE9F4sFWcIgPlVtxwYo-sAl&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1WugEB9NbubE9F4sFWcIgPlVtxwYo-sAl&sz=s600-rw",
+                  "archivo_id": "1WugEB9NbubE9F4sFWcIgPlVtxwYo-sAl",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-02T09:30:13.365Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1KhHFHIb42sRw705iQvnm4X2wYXcd9F4O&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1KhHFHIb42sRw705iQvnm4X2wYXcd9F4O&sz=s600-rw",
+                  "archivo_id": "1KhHFHIb42sRw705iQvnm4X2wYXcd9F4O",
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "PORTADA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-02T09:30:13.365Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1epzFbj1VhL7f9-QYqh3gEstNDjy_bZbe&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1epzFbj1VhL7f9-QYqh3gEstNDjy_bZbe&sz=s600-rw",
+                  "archivo_id": "1epzFbj1VhL7f9-QYqh3gEstNDjy_bZbe",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-02T09:30:13.365Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=19alngBPcc5A56GxiLnYuNkSkqaY3_EAa&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=19alngBPcc5A56GxiLnYuNkSkqaY3_EAa&sz=s600-rw",
+                  "archivo_id": "19alngBPcc5A56GxiLnYuNkSkqaY3_EAa",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-02T09:30:13.365Z"
                 }
               ],
               "variedad": [
@@ -36359,7 +36431,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "81",
+                  "valor": "79",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -36497,7 +36569,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "81"
+                          "stock": "79"
                         }
                       ]
                     }
@@ -36514,7 +36586,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "81"
+                          "stock": "79"
                         }
                       ]
                     }
@@ -36986,7 +37058,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "297",
+                  "valor": "296",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -37010,7 +37082,7 @@
                   "fuente": "IA_Gemini",
                   "rol": "PORTADA",
                   "orden": 13,
-                  "fecha_carga": "2026-10-08T04:05:29.192Z"
+                  "fecha_carga": "2026-12-02T09:23:20.779Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=1ey-jXqr2KeGQG42327kthKBYDxr-0bpU&sz=s1600-rw",
@@ -37021,7 +37093,7 @@
                   "fuente": "IA_Gemini",
                   "rol": "GALERIA",
                   "orden": 14,
-                  "fecha_carga": "2026-10-08T04:05:29.192Z"
+                  "fecha_carga": "2026-12-02T09:23:20.779Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=1oEKPHnBwf7jQaorWH9Q7NAF62tnP6rW4&sz=s1600-rw",
@@ -37032,7 +37104,7 @@
                   "fuente": "IA_Gemini",
                   "rol": "GALERIA",
                   "orden": 15,
-                  "fecha_carga": "2026-10-08T04:05:29.192Z"
+                  "fecha_carga": "2026-12-02T09:23:20.779Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=1jbWImRNuyvSpItAk_fzP9z41MXdSnkRt&sz=s1600-rw",
@@ -37043,7 +37115,7 @@
                   "fuente": "IA_Gemini",
                   "rol": "GALERIA",
                   "orden": 16,
-                  "fecha_carga": "2026-10-08T04:05:29.192Z"
+                  "fecha_carga": "2026-12-02T09:23:20.779Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=1K6gDWuDa7tKXZCCtklnaK8v4pQTLjmKH&sz=s1600-rw",
@@ -37054,7 +37126,7 @@
                   "fuente": "IA_Gemini",
                   "rol": "GALERIA",
                   "orden": 19,
-                  "fecha_carga": "2026-10-08T04:05:29.192Z"
+                  "fecha_carga": "2026-12-02T09:23:20.779Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=1cWItydGRGGMFeVx5Hngl_YKTVyijnBnO&sz=s1600-rw",
@@ -37065,18 +37137,40 @@
                   "fuente": "IA_Gemini",
                   "rol": "GALERIA",
                   "orden": 20,
-                  "fecha_carga": "2026-10-08T04:05:29.192Z"
+                  "fecha_carga": "2026-12-02T09:23:20.779Z"
                 },
                 {
                   "url": "https://drive.google.com/thumbnail?id=1om4QI6Os2eWP0Uwp3gX7HdNRKq34ZnYK&sz=s1600-rw",
                   "thumbnail_url": "https://drive.google.com/thumbnail?id=1om4QI6Os2eWP0Uwp3gX7HdNRKq34ZnYK&sz=s600-rw",
                   "archivo_id": "1om4QI6Os2eWP0Uwp3gX7HdNRKq34ZnYK",
                   "portada": false,
-                  "tipo": "image",
+                  "tipo": "imagen",
                   "fuente": "IA_Gemini",
                   "rol": "GALERIA",
                   "orden": 21,
-                  "fecha_carga": "2026-10-08T04:05:29.192Z"
+                  "fecha_carga": "2026-12-02T09:23:20.779Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1a6i8nFIvtOKLiCJMDQUHJC0ICIaeOzP0&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1a6i8nFIvtOKLiCJMDQUHJC0ICIaeOzP0&sz=s600-rw",
+                  "archivo_id": "1a6i8nFIvtOKLiCJMDQUHJC0ICIaeOzP0",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 22,
+                  "fecha_carga": "2026-12-02T09:23:20.779Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1oElUDpVKjP_EF2G5QLPGVLzIBxBRSpCO&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1oElUDpVKjP_EF2G5QLPGVLzIBxBRSpCO&sz=s600-rw",
+                  "archivo_id": "1oElUDpVKjP_EF2G5QLPGVLzIBxBRSpCO",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 23,
+                  "fecha_carga": "2026-12-02T09:23:20.779Z"
                 }
               ],
               "variedad": [
@@ -37091,7 +37185,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "297"
+                          "stock": "296"
                         }
                       ]
                     }
@@ -37108,7 +37202,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "297"
+                          "stock": "296"
                         }
                       ]
                     }
@@ -41615,7 +41709,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "83",
+                  "valor": "82",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -41631,9 +41725,48 @@
               "guia_talles_img": "",
               "imagen": [
                 {
-                  "url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "thumbnail_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "portada": true
+                  "url": "https://drive.google.com/thumbnail?id=17wqKj5b5jteiBHj4HuFAMp9t91314x-H&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=17wqKj5b5jteiBHj4HuFAMp9t91314x-H&sz=s600-rw",
+                  "archivo_id": "17wqKj5b5jteiBHj4HuFAMp9t91314x-H",
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-02T09:21:46.964Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1qZKBJWtMg-NpBqSHHQP6CI5ddacnZoY9&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1qZKBJWtMg-NpBqSHHQP6CI5ddacnZoY9&sz=s600-rw",
+                  "archivo_id": "1qZKBJWtMg-NpBqSHHQP6CI5ddacnZoY9",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-02T09:21:46.964Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1YsdL-C2x8ai91qWgLB1Xt14x4kQpQfQX&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1YsdL-C2x8ai91qWgLB1Xt14x4kQpQfQX&sz=s600-rw",
+                  "archivo_id": "1YsdL-C2x8ai91qWgLB1Xt14x4kQpQfQX",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-02T09:21:46.964Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=115ajS_1enRQKUZYFNVAj2WF3pANbmDjB&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=115ajS_1enRQKUZYFNVAj2WF3pANbmDjB&sz=s600-rw",
+                  "archivo_id": "115ajS_1enRQKUZYFNVAj2WF3pANbmDjB",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-02T09:21:46.964Z"
                 }
               ],
               "variedad": [
@@ -41648,7 +41781,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "83"
+                          "stock": "82"
                         }
                       ]
                     }
@@ -41665,7 +41798,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "83"
+                          "stock": "82"
                         }
                       ]
                     }
@@ -52066,7 +52199,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "143",
+                  "valor": "142",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -52149,7 +52282,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "143"
+                          "stock": "142"
                         }
                       ]
                     }
@@ -52166,7 +52299,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "143"
+                          "stock": "142"
                         }
                       ]
                     }
@@ -56355,9 +56488,26 @@
               "guia_talles_img": "",
               "imagen": [
                 {
-                  "url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "thumbnail_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "portada": true
+                  "url": "https://drive.google.com/thumbnail?id=1eh5KzdYJ9csxl_MOsObcYUNHCLDMeIy-&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1eh5KzdYJ9csxl_MOsObcYUNHCLDMeIy-&sz=s600-rw",
+                  "archivo_id": "1eh5KzdYJ9csxl_MOsObcYUNHCLDMeIy-",
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-02T09:28:15.509Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1mvmJgmguOU63OQsHT7wjZghhqUz_ButI&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1mvmJgmguOU63OQsHT7wjZghhqUz_ButI&sz=s600-rw",
+                  "archivo_id": "1mvmJgmguOU63OQsHT7wjZghhqUz_ButI",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-02T09:28:15.509Z"
                 }
               ],
               "variedad": [
@@ -56464,7 +56614,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "102",
+                  "valor": "101",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -56547,7 +56697,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "102"
+                          "stock": "101"
                         }
                       ]
                     }
@@ -56564,7 +56714,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "102"
+                          "stock": "101"
                         }
                       ]
                     }
@@ -58461,7 +58611,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "228",
+                  "valor": "227",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -58544,7 +58694,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "228"
+                          "stock": "227"
                         }
                       ]
                     }
@@ -58561,7 +58711,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "228"
+                          "stock": "227"
                         }
                       ]
                     }
@@ -58578,7 +58728,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "228"
+                          "stock": "227"
                         }
                       ]
                     }
@@ -62787,9 +62937,103 @@
               "guia_talles_img": "",
               "imagen": [
                 {
-                  "url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "thumbnail_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "portada": true
+                  "url": "https://drive.google.com/thumbnail?id=1G_2bGQO7z5su4bVlDP8XBAHlbRKxMup_&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1G_2bGQO7z5su4bVlDP8XBAHlbRKxMup_&sz=s600-rw",
+                  "archivo_id": "1G_2bGQO7z5su4bVlDP8XBAHlbRKxMup_",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-02T09:20:10.571Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1Y1GVbw8GcU0IRj8axOsQlQcpBGzEU4nc&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1Y1GVbw8GcU0IRj8axOsQlQcpBGzEU4nc&sz=s600-rw",
+                  "archivo_id": "1Y1GVbw8GcU0IRj8axOsQlQcpBGzEU4nc",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-02T09:20:10.571Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1JxJkBb9GJJ_NeF6HtVyW2vUibkgYMJQJ&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1JxJkBb9GJJ_NeF6HtVyW2vUibkgYMJQJ&sz=s600-rw",
+                  "archivo_id": "1JxJkBb9GJJ_NeF6HtVyW2vUibkgYMJQJ",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-02T09:20:10.571Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=10cA3lnYBtP0q8tUPlTnpA1LlBUUUbQlc&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=10cA3lnYBtP0q8tUPlTnpA1LlBUUUbQlc&sz=s600-rw",
+                  "archivo_id": "10cA3lnYBtP0q8tUPlTnpA1LlBUUUbQlc",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-02T09:20:10.571Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1S-IvcMIGlc-f4cEVMtDar5V6_Y79Rmzu&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1S-IvcMIGlc-f4cEVMtDar5V6_Y79Rmzu&sz=s600-rw",
+                  "archivo_id": "1S-IvcMIGlc-f4cEVMtDar5V6_Y79Rmzu",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-02T09:20:10.571Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1Oz0oB0fb7hPo5U-cB_AKYQk2sf6kGKrM&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1Oz0oB0fb7hPo5U-cB_AKYQk2sf6kGKrM&sz=s600-rw",
+                  "archivo_id": "1Oz0oB0fb7hPo5U-cB_AKYQk2sf6kGKrM",
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "PORTADA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-02T09:20:10.571Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1wCjvGgqy5Sc05A9Sy0paCeH8agSZcIRj&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1wCjvGgqy5Sc05A9Sy0paCeH8agSZcIRj&sz=s600-rw",
+                  "archivo_id": "1wCjvGgqy5Sc05A9Sy0paCeH8agSZcIRj",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-02T09:20:10.571Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1lR-9uQmS-7yg_gxAHrazGVUPgn6Qed-h&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1lR-9uQmS-7yg_gxAHrazGVUPgn6Qed-h&sz=s600-rw",
+                  "archivo_id": "1lR-9uQmS-7yg_gxAHrazGVUPgn6Qed-h",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 8,
+                  "fecha_carga": "2026-12-02T09:20:10.571Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1zRCIRsy0hDvlW5nX9WR_Oqh20GH_QFrQ&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1zRCIRsy0hDvlW5nX9WR_Oqh20GH_QFrQ&sz=s600-rw",
+                  "archivo_id": "1zRCIRsy0hDvlW5nX9WR_Oqh20GH_QFrQ",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 9,
+                  "fecha_carga": "2026-12-02T09:20:10.571Z"
                 }
               ],
               "variedad": [
@@ -64424,7 +64668,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "95",
+                  "valor": "93",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -64540,7 +64784,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "95"
+                          "stock": "93"
                         }
                       ]
                     }
@@ -65352,7 +65596,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "384",
+                  "valor": "378",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -65490,7 +65734,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "384"
+                          "stock": "378"
                         }
                       ]
                     }
@@ -65507,7 +65751,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "384"
+                          "stock": "378"
                         }
                       ]
                     }
@@ -65611,9 +65855,81 @@
               "guia_talles_img": "",
               "imagen": [
                 {
-                  "url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "thumbnail_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "portada": true
+                  "url": "https://drive.google.com/thumbnail?id=1094K_6hk3j2J5uygz_5V_ndVNqJyOeHh&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1094K_6hk3j2J5uygz_5V_ndVNqJyOeHh&sz=s600-rw",
+                  "archivo_id": "1094K_6hk3j2J5uygz_5V_ndVNqJyOeHh",
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-02T09:17:54.568Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1hsx1Vafixnhk2hv5m9iI54sxt3NiA38s&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1hsx1Vafixnhk2hv5m9iI54sxt3NiA38s&sz=s600-rw",
+                  "archivo_id": "1hsx1Vafixnhk2hv5m9iI54sxt3NiA38s",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-02T09:17:54.568Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1qAlYL06zUp4_hG4rimmRHMKZ-hUJkE7V&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1qAlYL06zUp4_hG4rimmRHMKZ-hUJkE7V&sz=s600-rw",
+                  "archivo_id": "1qAlYL06zUp4_hG4rimmRHMKZ-hUJkE7V",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-02T09:17:54.568Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1XQr9bgR9_1gowy2-WosUncMli9sneOsd&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1XQr9bgR9_1gowy2-WosUncMli9sneOsd&sz=s600-rw",
+                  "archivo_id": "1XQr9bgR9_1gowy2-WosUncMli9sneOsd",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-02T09:17:54.568Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1d-MC8xAEjajmFeiIjoYwKN7VgKyEds5D&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1d-MC8xAEjajmFeiIjoYwKN7VgKyEds5D&sz=s600-rw",
+                  "archivo_id": "1d-MC8xAEjajmFeiIjoYwKN7VgKyEds5D",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-02T09:17:54.568Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1shls7Wc6Hcrz9IjOvjcQrLnDvNORuFyH&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1shls7Wc6Hcrz9IjOvjcQrLnDvNORuFyH&sz=s600-rw",
+                  "archivo_id": "1shls7Wc6Hcrz9IjOvjcQrLnDvNORuFyH",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-02T09:17:54.568Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=10Yy6Esu0rOGORgRsgxzIyAjT0Faldd0n&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=10Yy6Esu0rOGORgRsgxzIyAjT0Faldd0n&sz=s600-rw",
+                  "archivo_id": "10Yy6Esu0rOGORgRsgxzIyAjT0Faldd0n",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-02T09:17:54.568Z"
                 }
               ],
               "variedad": [
@@ -68430,9 +68746,114 @@
               "guia_talles_img": "",
               "imagen": [
                 {
-                  "url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "thumbnail_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "portada": true
+                  "url": "https://drive.google.com/thumbnail?id=1KSbhyzOT8X8cylRlZU7BjV4Df8GbfS7j&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1KSbhyzOT8X8cylRlZU7BjV4Df8GbfS7j&sz=s600-rw",
+                  "archivo_id": "1KSbhyzOT8X8cylRlZU7BjV4Df8GbfS7j",
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "PORTADA",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-02T12:52:21.602Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1HyqiUNIHTDBovBW7FNxfXmUT6K9L4T_H&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1HyqiUNIHTDBovBW7FNxfXmUT6K9L4T_H&sz=s600-rw",
+                  "archivo_id": "1HyqiUNIHTDBovBW7FNxfXmUT6K9L4T_H",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-02T12:52:21.602Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1rDrxz4VM5tigolc5RYNCeLShdiLt45Aa&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1rDrxz4VM5tigolc5RYNCeLShdiLt45Aa&sz=s600-rw",
+                  "archivo_id": "1rDrxz4VM5tigolc5RYNCeLShdiLt45Aa",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-02T12:52:21.602Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1C61IjEMAImzwLcI6XX3C8Kj5Rd-ecEdr&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1C61IjEMAImzwLcI6XX3C8Kj5Rd-ecEdr&sz=s600-rw",
+                  "archivo_id": "1C61IjEMAImzwLcI6XX3C8Kj5Rd-ecEdr",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-02T12:52:21.602Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1aWpbT8q2mEzOmbeD3jNDPelUd8yTiAMb&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1aWpbT8q2mEzOmbeD3jNDPelUd8yTiAMb&sz=s600-rw",
+                  "archivo_id": "1aWpbT8q2mEzOmbeD3jNDPelUd8yTiAMb",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-02T12:52:21.602Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1QI-6CUfuuWCLvaZndfyG14MtQolocvyF&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1QI-6CUfuuWCLvaZndfyG14MtQolocvyF&sz=s600-rw",
+                  "archivo_id": "1QI-6CUfuuWCLvaZndfyG14MtQolocvyF",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-02T12:52:21.602Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1TNbyzvxv1doPeZKtIV22kLo3B_gdr_MN&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1TNbyzvxv1doPeZKtIV22kLo3B_gdr_MN&sz=s600-rw",
+                  "archivo_id": "1TNbyzvxv1doPeZKtIV22kLo3B_gdr_MN",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-02T12:52:21.602Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=17sqvmEpvu1qfRVC2MtTTRPaqt2H2rjC7&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=17sqvmEpvu1qfRVC2MtTTRPaqt2H2rjC7&sz=s600-rw",
+                  "archivo_id": "17sqvmEpvu1qfRVC2MtTTRPaqt2H2rjC7",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 8,
+                  "fecha_carga": "2026-12-02T12:52:21.602Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=16s039KH9rfiqlWrWs31p-SvsZ3ktZibN&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=16s039KH9rfiqlWrWs31p-SvsZ3ktZibN&sz=s600-rw",
+                  "archivo_id": "16s039KH9rfiqlWrWs31p-SvsZ3ktZibN",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 9,
+                  "fecha_carga": "2026-12-02T12:52:21.602Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1_4tt7VVkamDasFpVJLXmBeUJMgfSBquj&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1_4tt7VVkamDasFpVJLXmBeUJMgfSBquj&sz=s600-rw",
+                  "archivo_id": "1_4tt7VVkamDasFpVJLXmBeUJMgfSBquj",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 11,
+                  "fecha_carga": "2026-12-02T12:52:21.602Z"
                 }
               ],
               "variedad": [
@@ -89787,5 +90208,5 @@
     "banco": "MercadoPago"
   },
   "aplicar_marca_agua": false,
-  "timestamp_ms": 1796202902189
+  "timestamp_ms": 1796217338704
 }
