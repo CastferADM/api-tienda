@@ -260952,6 +260952,85 @@
           "netoGravado": 0,
           "montoIva": 0
         }
+      ],
+      "c2f98906": [
+        {
+          "id": "c423b943",
+          "fecha": "2026-12-03 03:45",
+          "origen": "Pedido Local",
+          "estado": "SOLICITADO",
+          "total": 492000,
+          "clienteId": "3ce56fce",
+          "nombreCliente": "Funes Sergio Adrian",
+          "clienteInfo": {
+            "id": "3ce56fce",
+            "nombre": "Funes Sergio Adrian",
+            "celular": "2604817975",
+            "email": "castfer2498@gmail.com",
+            "cuit": 23084096,
+            "condicionFiscal": "Consumidor Final",
+            "tipoEnvio": "SUCURSAL",
+            "agenciaEnvio": "VIA CARGO",
+            "cp": "5600",
+            "localidad": "San Rafael",
+            "provincia": "Mendoza",
+            "direccion": ""
+          },
+          "celularCliente": "2604817975",
+          "emailCliente": "castfer2498@gmail.com",
+          "tiendaId": "CASTFER",
+          "metodoPago": "Transferencia",
+          "cajaId": "c2f98906",
+          "asesor": "BRYAN COLQUE",
+          "fechaCaja": "2026-12-03",
+          "bancoTransferencia": "MercadoPago",
+          "aliasTransferencia": "br.3295",
+          "costoEnvio": 0,
+          "recargoTransferencia": 0,
+          "recargoMenor": 0,
+          "detalles": [
+            {
+              "id": "c423b943-29134",
+              "descripcion": "BERM5732-Surtido-Surtido-CASTFER",
+              "cantidad": 12,
+              "precioUnitario": 19000,
+              "subtotal": 228000,
+              "tipoPrecio": "BERM5732-Docena",
+              "productoId": "BERM5732",
+              "color": "Surtido",
+              "talle": "Surtido",
+              "variedadId": "BERM5732-Surtido-Surtido-CASTFER"
+            },
+            {
+              "id": "c423b943-29135",
+              "descripcion": "BERM5688-Surtido-Surtido-CASTFER",
+              "cantidad": 12,
+              "precioUnitario": 22000,
+              "subtotal": 264000,
+              "tipoPrecio": "BERM5688-Docena",
+              "productoId": "BERM5688",
+              "color": "Surtido",
+              "talle": "Surtido",
+              "variedadId": "BERM5688-Surtido-Surtido-CASTFER"
+            }
+          ],
+          "pagoEfectivo": 0,
+          "montoProductos": 492000,
+          "subtotal": 492000,
+          "tipoVenta": "PEDIDO",
+          "compraMinima": 4,
+          "pagoMixto": false,
+          "desactivarRecargoTransferencia": true,
+          "tipoComprobante": "TICKET_COMUN",
+          "estadoFacturacion": "NO_FISCAL",
+          "puntoVenta": "",
+          "numeroComprobante": "",
+          "cae": "",
+          "caeVencimiento": "",
+          "facturaPdfUrl": "",
+          "netoGravado": 0,
+          "montoIva": 0
+        }
       ]
     },
     "JM MAYORISTA": {
@@ -264454,6 +264533,15 @@
       "horaIniciada": "Sat D",
       "horaFinalizada": "Sun D",
       "estado": "ABIERTA"
+    },
+    "c2f98906": {
+      "cajaId": "c2f98906",
+      "fecha": "2026-12-03",
+      "tienda": "CASTFER",
+      "asesor": "BRYAN COLQUE",
+      "horaIniciada": "Sat D",
+      "horaFinalizada": "Sun D",
+      "estado": "ABIERTA"
     }
   },
   "stores": {
@@ -267237,6 +267325,15 @@
         "horaIniciada": "Sat D",
         "horaFinalizada": "Sun D",
         "estado": "ABIERTA"
+      },
+      {
+        "cajaId": "c2f98906",
+        "fecha": "2026-12-03",
+        "tienda": "CASTFER",
+        "asesor": "BRYAN COLQUE",
+        "horaIniciada": "Sat D",
+        "horaFinalizada": "Sun D",
+        "estado": "ABIERTA"
       }
     ]
   },
@@ -268010,7 +268107,7 @@
     "JOGG7797": "https://drive.google.com/thumbnail?id=136P5tBkyQYuO0TD36jtOz739bXSSJ8Ve&sz=s600-rw",
     "BERM2664": "https://drive.google.com/thumbnail?id=1SXZEdAagUQyl7d_iNpC71D783KyvGNit&sz=s600-rw",
     "BERM5732": "https://drive.google.com/thumbnail?id=1fsjL3wIo0_Sv4Ki5bVkONGz0-cwAP-P1&sz=s600-rw",
-    "SHOR6862": "https://drive.google.com/thumbnail?id=16s039KH9rfiqlWrWs31p-SvsZ3ktZibN&sz=s600-rw",
+    "SHOR6862": "https://drive.google.com/thumbnail?id=1YH-UxlIxtcnLONZV4BAS6RwH3DDTA5CK&sz=s600-rw",
     "BERM7070": "https://drive.google.com/thumbnail?id=18LtGtg1ias7EjRCdeNz6upPw6E7vZPvu&sz=s600-rw",
     "REME7888": "https://drive.google.com/thumbnail?id=1PF3aYLuNqOQHeNfnNdPPthbrpcs2JlyX&sz=s600-rw",
     "REME4286": "https://drive.google.com/thumbnail?id=10OOZlAsX1vR9oP2zlgNKJKf8cSFPIWui&sz=s600-rw",
@@ -268018,5 +268115,5 @@
     "PANT5316": "https://drive.google.com/thumbnail?id=1eh5KzdYJ9csxl_MOsObcYUNHCLDMeIy-&sz=s600-rw",
     "CHOM1020": "https://drive.google.com/thumbnail?id=1YHMEdroG1IKfljlgLGsQpX_QWkdR10FD&sz=s600-rw"
   },
-  "timestamp_ms": 1796261097183
+  "timestamp_ms": 1796279096380
 }
