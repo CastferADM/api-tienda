@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T05:42:56.826Z",
-  "timestamp_ms": 1796276716587,
+  "generated_at": "2026-12-03T13:57:54.567Z",
+  "timestamp_ms": 1796306410631,
   "stores": {
     "CASTFER": {
       "name": "CASTFER",
@@ -1109,7 +1109,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": -3
+          "stock": 0
         },
         {
           "variation_id": "BERM1889-Surtido-Surtido-JM MAYORISTA",
@@ -1424,7 +1424,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 8
+          "stock": 0
         },
         {
           "variation_id": "BERM2695-Surtido-Surtido-JM MAYORISTA",
@@ -2266,7 +2266,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": -1
+          "stock": 0
         },
         {
           "variation_id": "BERM6032-Surtido-Surtido-JM MAYORISTA",
@@ -2692,7 +2692,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 24
+          "stock": 0
         },
         {
           "variation_id": "BERM6774-Surtido-Surtido-JM MAYORISTA",
@@ -14628,7 +14628,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 343
+          "stock": 341
         },
         {
           "variation_id": "JOGG2883-Surtido-Surtido-JM MAYORISTA",
@@ -17146,7 +17146,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 8058
+          "stock": 8057
         },
         {
           "variation_id": "OFER4741-Surtido-Surtido-JM MAYORISTA",
@@ -18120,7 +18120,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 82
+          "stock": 81
         },
         {
           "variation_id": "PANT2984-Surtido-Surtido-JM MAYORISTA",
@@ -48719,7 +48719,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 30
+          "stock": 29
         },
         {
           "variation_id": "PANT3122-Surtido-Surtido-JM MAYORISTA",
@@ -50568,7 +50568,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 15
+          "stock": 14
         },
         {
           "variation_id": "PANT2955-Surtido-Surtido-JM MAYORISTA",
@@ -50690,7 +50690,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 135
+          "stock": 123
         },
         {
           "variation_id": "PANT2493-Surtido-Surtido-JM MAYORISTA",
@@ -51425,7 +51425,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 662
+          "stock": 661
         },
         {
           "variation_id": "BERM5868-Surtido-Surtido-JM MAYORISTA",
@@ -52052,7 +52052,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 101
+          "stock": 100
         },
         {
           "variation_id": "CHOM4640-Surtido-Surtido-JM MAYORISTA",
@@ -52479,7 +52479,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 480
+          "stock": 479
         },
         {
           "variation_id": "PANT8320-Surtido-Surtido-JM MAYORISTA",
@@ -53647,7 +53647,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 134
+          "stock": 133
         },
         {
           "variation_id": "JOGG7797-Surtido-Surtido-JM MAYORISTA",
@@ -54202,6 +54202,67 @@
         }
       ],
       "lastUpdate": "2026-12-01T08:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "CAMI8928",
+      "sku": "CAMI8928",
+      "secondarySku": "",
+      "model": "Cuello cubano floreado",
+      "name": "Cuello cubano floreado",
+      "price": 11000,
+      "minor_surcharge": 0,
+      "category": "Camisa",
+      "categoryName": "Camisa",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "CASTFER",
+      "gender": "Hombre",
+      "season": "SIN-TEMPORADA",
+      "style": "Liso",
+      "material": "",
+      "ageGroup": "Adulto",
+      "sizes": "Surtido,M,L,XL,XXL",
+      "colors": "Surtido,Negro,Blanco",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "CAMI8928-Surtido-Surtido-CASTFER",
+          "store_id": "CASTFER",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 90
+        },
+        {
+          "variation_id": "CAMI8928-Surtido-Surtido-JM MAYORISTA",
+          "store_id": "JM MAYORISTA",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "CAMI8928-Menor",
+          "variedad_id": "CAMI8928-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 22000,
+          "precio_unitario": 22000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "CAMI8928-Curva",
+          "variedad_id": "CAMI8928-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 15000,
+          "precio_unitario": 15000,
+          "cantidad_minima": 4,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-03T08:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -82133,7 +82194,7 @@
       "NOMBRE_COMPLETO": "Rosalia arely perez",
       "CELULAR": "2974114289",
       "CORREO_ELECTRONICO": "arelyrosalia9@gmail.com",
-      "CUIT_DNI": "9000",
+      "CUIT_DNI": "94358138",
       "CONDICION_FISCAL": "Consumidor Final",
       "TIPO_ENVIO": "DOMICILIO",
       "AGENCIA_ENVIO": "UNION",
@@ -82152,7 +82213,7 @@
       "celular": "2974114289",
       "email": "arelyrosalia9@gmail.com",
       "correo": "arelyrosalia9@gmail.com",
-      "cuit_dni": "9000",
+      "cuit_dni": "94358138",
       "condicion_fiscal": "Consumidor Final",
       "clasificacion": "COMPLETO",
       "tipo_envio": "DOMICILIO",
@@ -110138,7 +110199,7 @@
       "NOMBRE_COMPLETO": "Rosalia arely perez",
       "CELULAR": "2974114289",
       "CORREO_ELECTRONICO": "arelyrosalia9@gmail.com",
-      "CUIT_DNI": "9000",
+      "CUIT_DNI": "94358138",
       "CONDICION_FISCAL": "Consumidor Final",
       "TIPO_ENVIO": "DOMICILIO",
       "AGENCIA_ENVIO": "UNION",
@@ -110157,7 +110218,7 @@
       "celular": "2974114289",
       "email": "arelyrosalia9@gmail.com",
       "correo": "arelyrosalia9@gmail.com",
-      "cuit_dni": "9000",
+      "cuit_dni": "94358138",
       "condicion_fiscal": "Consumidor Final",
       "clasificacion": "COMPLETO",
       "tipo_envio": "DOMICILIO",
@@ -125799,6 +125860,28 @@
         "precio": 28000,
         "precio_unitario": 28000,
         "cantidad_minima": 6,
+        "visible": true
+      }
+    ],
+    "CAMI8928": [
+      {
+        "id": "CAMI8928-Menor",
+        "variedad_id": "CAMI8928-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 22000,
+        "precio_unitario": 22000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "CAMI8928-Curva",
+        "variedad_id": "CAMI8928-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 15000,
+        "precio_unitario": 15000,
+        "cantidad_minima": 4,
         "visible": true
       }
     ]
