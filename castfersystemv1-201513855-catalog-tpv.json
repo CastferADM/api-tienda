@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T23:13:32.736Z",
-  "timestamp_ms": 1796426124945,
+  "generated_at": "2026-12-05T11:42:54.075Z",
+  "timestamp_ms": 1796471104270,
   "stores": {
     "CASTFER": {
       "name": "CASTFER",
@@ -54838,8 +54838,8 @@
       "id": "BERM3522",
       "sku": "AK61730",
       "secondarySku": "AK61730",
-      "model": "Chino de vestir camuflado OFERTA",
-      "name": "Chino de vestir camuflado OFERTA",
+      "model": "Chino de vestir camuflado",
+      "name": "Chino de vestir camuflado",
       "price": 6200,
       "minor_surcharge": 0,
       "category": "Bermuda",
@@ -54860,7 +54860,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": 120
         },
         {
           "variation_id": "BERM3522-Surtido-Surtido-JM MAYORISTA",
@@ -54912,7 +54912,7 @@
           "visible": true
         }
       ],
-      "lastUpdate": "2026-12-04T08:00:00.000Z",
+      "lastUpdate": "2026-12-05T08:00:00.000Z",
       "fecha_creacion": ""
     },
     {
@@ -54941,7 +54941,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": 192
         },
         {
           "variation_id": "SHOR5525-Surtido-Surtido-JM MAYORISTA",
@@ -54957,8 +54957,8 @@
           "variedad_id": "SHOR5525-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 13800,
-          "precio_unitario": 13800,
+          "precio": 15000,
+          "precio_unitario": 15000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -54967,29 +54967,9 @@
           "variedad_id": "SHOR5525-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 10350,
-          "precio_unitario": 10350,
+          "precio": 10000,
+          "precio_unitario": 10000,
           "cantidad_minima": 12,
-          "visible": true
-        },
-        {
-          "id": "SHOR5525-Curva",
-          "variedad_id": "SHOR5525-Curva",
-          "nombre": "Curva",
-          "variedad": "Curva",
-          "precio": 10350,
-          "precio_unitario": 10350,
-          "cantidad_minima": 4,
-          "visible": true
-        },
-        {
-          "id": "SHOR5525-Media-Docena",
-          "variedad_id": "SHOR5525-Media-Docena",
-          "nombre": "Media-Docena",
-          "variedad": "Media-Docena",
-          "precio": 10350,
-          "precio_unitario": 10350,
-          "cantidad_minima": 6,
           "visible": true
         }
       ],
@@ -55007,7 +54987,7 @@
       "category": "Short",
       "categoryName": "Short",
       "parentCategory": "INDUMENTARIA",
-      "brand": "SSJ",
+      "brand": "URUS",
       "gender": "Hombre",
       "season": "VERANO",
       "style": "Liso",
@@ -55022,7 +55002,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": 192
         },
         {
           "variation_id": "SHOR6172-Surtido-Surtido-JM MAYORISTA",
@@ -55038,8 +55018,8 @@
           "variedad_id": "SHOR6172-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 13800,
-          "precio_unitario": 13800,
+          "precio": 15000,
+          "precio_unitario": 15000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -55048,33 +55028,337 @@
           "variedad_id": "SHOR6172-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 10350,
-          "precio_unitario": 10350,
+          "precio": 10000,
+          "precio_unitario": 10000,
+          "cantidad_minima": 12,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-05T08:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "BERM2277",
+      "sku": "BK53952",
+      "secondarySku": "BK53952",
+      "model": "Secado Rapido",
+      "name": "Secado Rapido",
+      "price": 14100,
+      "minor_surcharge": 0,
+      "category": "Bermuda",
+      "categoryName": "Bermuda",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "YD",
+      "gender": "Hombre",
+      "season": "SIN-TEMPORADA",
+      "style": "Liso",
+      "material": "Cire secado rapido",
+      "ageGroup": "Adulto",
+      "sizes": "Surtido,40,42,44,46,48,50,52",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "BERM2277-Surtido-Surtido-CASTFER",
+          "store_id": "CASTFER",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM2277-Surtido-Surtido-JM MAYORISTA",
+          "store_id": "JM MAYORISTA",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "BERM2277-Menor",
+          "variedad_id": "BERM2277-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 28200,
+          "precio_unitario": 28200,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "BERM2277-Docena",
+          "variedad_id": "BERM2277-Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 21150,
+          "precio_unitario": 21150,
           "cantidad_minima": 12,
           "visible": true
         },
         {
-          "id": "SHOR6172-Curva",
-          "variedad_id": "SHOR6172-Curva",
+          "id": "BERM2277-Curva",
+          "variedad_id": "BERM2277-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
-          "precio": 10350,
-          "precio_unitario": 10350,
-          "cantidad_minima": 4,
+          "precio": 21150,
+          "precio_unitario": 21150,
+          "cantidad_minima": 7,
           "visible": true
         },
         {
-          "id": "SHOR6172-Media-Docena",
-          "variedad_id": "SHOR6172-Media-Docena",
+          "id": "BERM2277-Media-Docena",
+          "variedad_id": "BERM2277-Media-Docena",
           "nombre": "Media-Docena",
           "variedad": "Media-Docena",
-          "precio": 10350,
-          "precio_unitario": 10350,
+          "precio": 21150,
+          "precio_unitario": 21150,
           "cantidad_minima": 6,
           "visible": true
         }
       ],
-      "lastUpdate": "2026-12-04T08:00:00.000Z",
+      "lastUpdate": "2026-12-05T08:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "MUSC4829",
+      "sku": "YT6025EX",
+      "secondarySku": "YT6025EX",
+      "model": "Talle especial",
+      "name": "Talle especial",
+      "price": 9800,
+      "minor_surcharge": 0,
+      "category": "Musculosa",
+      "categoryName": "Musculosa",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "I-RUN",
+      "gender": "Hombre",
+      "season": "SIN-TEMPORADA",
+      "style": "Liso",
+      "material": "Algodon",
+      "ageGroup": "Adulto",
+      "sizes": "Surtido,2XL,3XL,4XL,5XL",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "MUSC4829-Surtido-Surtido-CASTFER",
+          "store_id": "CASTFER",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC4829-Surtido-Surtido-JM MAYORISTA",
+          "store_id": "JM MAYORISTA",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "MUSC4829-Menor",
+          "variedad_id": "MUSC4829-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 19600,
+          "precio_unitario": 19600,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "MUSC4829-Docena",
+          "variedad_id": "MUSC4829-Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 14700,
+          "precio_unitario": 14700,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "MUSC4829-Curva",
+          "variedad_id": "MUSC4829-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 14700,
+          "precio_unitario": 14700,
+          "cantidad_minima": 4,
+          "visible": true
+        },
+        {
+          "id": "MUSC4829-Media-Docena",
+          "variedad_id": "MUSC4829-Media-Docena",
+          "nombre": "Media-Docena",
+          "variedad": "Media-Docena",
+          "precio": 14700,
+          "precio_unitario": 14700,
+          "cantidad_minima": 6,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-05T08:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "MUSC9702",
+      "sku": "YT-6027EX",
+      "secondarySku": "YT-6027EX",
+      "model": "Talle especial",
+      "name": "Talle especial",
+      "price": 9800,
+      "minor_surcharge": 0,
+      "category": "Musculosa",
+      "categoryName": "Musculosa",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "I-RUN",
+      "gender": "Hombre",
+      "season": "SIN-TEMPORADA",
+      "style": "Liso",
+      "material": "Algodon",
+      "ageGroup": "Adulto",
+      "sizes": "Surtido,2XL,3XL,4XL,5XL",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "MUSC9702-Surtido-Surtido-CASTFER",
+          "store_id": "CASTFER",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC9702-Surtido-Surtido-JM MAYORISTA",
+          "store_id": "JM MAYORISTA",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "MUSC9702-Menor",
+          "variedad_id": "MUSC9702-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 19600,
+          "precio_unitario": 19600,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "MUSC9702-Docena",
+          "variedad_id": "MUSC9702-Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 14700,
+          "precio_unitario": 14700,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "MUSC9702-Curva",
+          "variedad_id": "MUSC9702-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 14700,
+          "precio_unitario": 14700,
+          "cantidad_minima": 4,
+          "visible": true
+        },
+        {
+          "id": "MUSC9702-Media-Docena",
+          "variedad_id": "MUSC9702-Media-Docena",
+          "nombre": "Media-Docena",
+          "variedad": "Media-Docena",
+          "precio": 14700,
+          "precio_unitario": 14700,
+          "cantidad_minima": 6,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-05T08:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "BERM2945",
+      "sku": "BC8147M",
+      "secondarySku": "BC8147M",
+      "model": "Cargo 3/4 CAMUFLADO",
+      "name": "Cargo 3/4 CAMUFLADO",
+      "price": 14500,
+      "minor_surcharge": 0,
+      "category": "Bermuda",
+      "categoryName": "Bermuda",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "ELT",
+      "gender": "Hombre",
+      "season": "SIN-TEMPORADA",
+      "style": "Liso",
+      "material": "Gabardina",
+      "ageGroup": "Adulto",
+      "sizes": "Surtido,40,42,44,46,48,50",
+      "colors": "Surtido",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "BERM2945-Surtido-Surtido-CASTFER",
+          "store_id": "CASTFER",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM2945-Surtido-Surtido-JM MAYORISTA",
+          "store_id": "JM MAYORISTA",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "BERM2945-Menor",
+          "variedad_id": "BERM2945-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 29000,
+          "precio_unitario": 29000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "BERM2945-Docena",
+          "variedad_id": "BERM2945-Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 21750,
+          "precio_unitario": 21750,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "BERM2945-Curva",
+          "variedad_id": "BERM2945-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 21750,
+          "precio_unitario": 21750,
+          "cantidad_minima": 6,
+          "visible": true
+        },
+        {
+          "id": "BERM2945-Media-Docena",
+          "variedad_id": "BERM2945-Media-Docena",
+          "nombre": "Media-Docena",
+          "variedad": "Media-Docena",
+          "precio": 21750,
+          "precio_unitario": 21750,
+          "cantidad_minima": 6,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-05T08:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -126963,8 +127247,8 @@
         "variedad_id": "SHOR5525-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 13800,
-        "precio_unitario": 13800,
+        "precio": 15000,
+        "precio_unitario": 15000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -126973,29 +127257,9 @@
         "variedad_id": "SHOR5525-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 10350,
-        "precio_unitario": 10350,
+        "precio": 10000,
+        "precio_unitario": 10000,
         "cantidad_minima": 12,
-        "visible": true
-      },
-      {
-        "id": "SHOR5525-Curva",
-        "variedad_id": "SHOR5525-Curva",
-        "nombre": "Curva",
-        "variedad": "Curva",
-        "precio": 10350,
-        "precio_unitario": 10350,
-        "cantidad_minima": 4,
-        "visible": true
-      },
-      {
-        "id": "SHOR5525-Media-Docena",
-        "variedad_id": "SHOR5525-Media-Docena",
-        "nombre": "Media-Docena",
-        "variedad": "Media-Docena",
-        "precio": 10350,
-        "precio_unitario": 10350,
-        "cantidad_minima": 6,
         "visible": true
       }
     ],
@@ -127005,8 +127269,8 @@
         "variedad_id": "SHOR6172-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 13800,
-        "precio_unitario": 13800,
+        "precio": 15000,
+        "precio_unitario": 15000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -127015,28 +127279,176 @@
         "variedad_id": "SHOR6172-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 10350,
-        "precio_unitario": 10350,
+        "precio": 10000,
+        "precio_unitario": 10000,
+        "cantidad_minima": 12,
+        "visible": true
+      }
+    ],
+    "BERM2277": [
+      {
+        "id": "BERM2277-Menor",
+        "variedad_id": "BERM2277-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 28200,
+        "precio_unitario": 28200,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "BERM2277-Docena",
+        "variedad_id": "BERM2277-Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 21150,
+        "precio_unitario": 21150,
         "cantidad_minima": 12,
         "visible": true
       },
       {
-        "id": "SHOR6172-Curva",
-        "variedad_id": "SHOR6172-Curva",
+        "id": "BERM2277-Curva",
+        "variedad_id": "BERM2277-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
-        "precio": 10350,
-        "precio_unitario": 10350,
+        "precio": 21150,
+        "precio_unitario": 21150,
+        "cantidad_minima": 7,
+        "visible": true
+      },
+      {
+        "id": "BERM2277-Media-Docena",
+        "variedad_id": "BERM2277-Media-Docena",
+        "nombre": "Media-Docena",
+        "variedad": "Media-Docena",
+        "precio": 21150,
+        "precio_unitario": 21150,
+        "cantidad_minima": 6,
+        "visible": true
+      }
+    ],
+    "MUSC4829": [
+      {
+        "id": "MUSC4829-Menor",
+        "variedad_id": "MUSC4829-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 19600,
+        "precio_unitario": 19600,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "MUSC4829-Docena",
+        "variedad_id": "MUSC4829-Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 14700,
+        "precio_unitario": 14700,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "MUSC4829-Curva",
+        "variedad_id": "MUSC4829-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 14700,
+        "precio_unitario": 14700,
         "cantidad_minima": 4,
         "visible": true
       },
       {
-        "id": "SHOR6172-Media-Docena",
-        "variedad_id": "SHOR6172-Media-Docena",
+        "id": "MUSC4829-Media-Docena",
+        "variedad_id": "MUSC4829-Media-Docena",
         "nombre": "Media-Docena",
         "variedad": "Media-Docena",
-        "precio": 10350,
-        "precio_unitario": 10350,
+        "precio": 14700,
+        "precio_unitario": 14700,
+        "cantidad_minima": 6,
+        "visible": true
+      }
+    ],
+    "MUSC9702": [
+      {
+        "id": "MUSC9702-Menor",
+        "variedad_id": "MUSC9702-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 19600,
+        "precio_unitario": 19600,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "MUSC9702-Docena",
+        "variedad_id": "MUSC9702-Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 14700,
+        "precio_unitario": 14700,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "MUSC9702-Curva",
+        "variedad_id": "MUSC9702-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 14700,
+        "precio_unitario": 14700,
+        "cantidad_minima": 4,
+        "visible": true
+      },
+      {
+        "id": "MUSC9702-Media-Docena",
+        "variedad_id": "MUSC9702-Media-Docena",
+        "nombre": "Media-Docena",
+        "variedad": "Media-Docena",
+        "precio": 14700,
+        "precio_unitario": 14700,
+        "cantidad_minima": 6,
+        "visible": true
+      }
+    ],
+    "BERM2945": [
+      {
+        "id": "BERM2945-Menor",
+        "variedad_id": "BERM2945-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 29000,
+        "precio_unitario": 29000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "BERM2945-Docena",
+        "variedad_id": "BERM2945-Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 21750,
+        "precio_unitario": 21750,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "BERM2945-Curva",
+        "variedad_id": "BERM2945-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 21750,
+        "precio_unitario": 21750,
+        "cantidad_minima": 6,
+        "visible": true
+      },
+      {
+        "id": "BERM2945-Media-Docena",
+        "variedad_id": "BERM2945-Media-Docena",
+        "nombre": "Media-Docena",
+        "variedad": "Media-Docena",
+        "precio": 21750,
+        "precio_unitario": 21750,
         "cantidad_minima": 6,
         "visible": true
       }
