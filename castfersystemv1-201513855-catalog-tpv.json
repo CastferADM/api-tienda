@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T19:43:06.899Z",
-  "timestamp_ms": 1796499946411,
+  "generated_at": "2026-12-07T04:58:04.294Z",
+  "timestamp_ms": 1796619628288,
   "stores": {
     "CASTFER": {
       "name": "CASTFER",
@@ -55286,7 +55286,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": 144
         },
         {
           "variation_id": "BERM2945-Surtido-Surtido-JM MAYORISTA",
@@ -55302,8 +55302,8 @@
           "variedad_id": "BERM2945-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 29000,
-          "precio_unitario": 29000,
+          "precio": 26000,
+          "precio_unitario": 26000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -55312,29 +55312,9 @@
           "variedad_id": "BERM2945-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 21750,
-          "precio_unitario": 21750,
+          "precio": 20000,
+          "precio_unitario": 20000,
           "cantidad_minima": 12,
-          "visible": true
-        },
-        {
-          "id": "BERM2945-Curva",
-          "variedad_id": "BERM2945-Curva",
-          "nombre": "Curva",
-          "variedad": "Curva",
-          "precio": 21750,
-          "precio_unitario": 21750,
-          "cantidad_minima": 6,
-          "visible": true
-        },
-        {
-          "id": "BERM2945-Media-Docena",
-          "variedad_id": "BERM2945-Media-Docena",
-          "nombre": "Media-Docena",
-          "variedad": "Media-Docena",
-          "precio": 21750,
-          "precio_unitario": 21750,
-          "cantidad_minima": 6,
           "visible": true
         }
       ],
@@ -127377,8 +127357,8 @@
         "variedad_id": "BERM2945-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 29000,
-        "precio_unitario": 29000,
+        "precio": 26000,
+        "precio_unitario": 26000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -127387,29 +127367,9 @@
         "variedad_id": "BERM2945-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 21750,
-        "precio_unitario": 21750,
+        "precio": 20000,
+        "precio_unitario": 20000,
         "cantidad_minima": 12,
-        "visible": true
-      },
-      {
-        "id": "BERM2945-Curva",
-        "variedad_id": "BERM2945-Curva",
-        "nombre": "Curva",
-        "variedad": "Curva",
-        "precio": 21750,
-        "precio_unitario": 21750,
-        "cantidad_minima": 6,
-        "visible": true
-      },
-      {
-        "id": "BERM2945-Media-Docena",
-        "variedad_id": "BERM2945-Media-Docena",
-        "nombre": "Media-Docena",
-        "variedad": "Media-Docena",
-        "precio": 21750,
-        "precio_unitario": 21750,
-        "cantidad_minima": 6,
         "visible": true
       }
     ]
