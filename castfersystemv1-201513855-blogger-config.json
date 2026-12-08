@@ -2,12 +2,12 @@
   "status": "0",
   "message": "Éxito (Bridge V3 + Smart API)",
   "pagina_url": "https://cast-fer.blogspot.com",
-  "pagina_logo": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&amp;fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
+  "pagina_logo": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
   "pagina_tienda": {
     "tienda_id": "CASTFER",
     "descripcion": "Distribuidora mayorista de Indumentaria y Lencería importada al mejor precio y calidad",
-    "logo_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&amp;fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
-    "vcard_url": "https://script.google.com/macros/s/AKfycbxw0K2xeU6quzBcJLDbg6IOVWKx7XlmdsANjVTJdzW-kbPJ3H2Tz6bxgfMZ1zU6aZfxRw/exec?firstName=CASTFER&lastName=BRYAN%20COLQUE&email=castfer2498%40gmail.com&cellPhone=1132264462&workPhone=1150055119&address=Bacacay%202946&org=CASTFER&title=Administrador&birthday=20200602&url=%7B%22Url%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%7D&image=%7B%22Url%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%7D&note=Ventas%20y%20servicios.%20Atenci%C3%B3n%20de%20lunes%20a%20viernes%2C%2010%3A00%20a%2018%3A00%20hs%20y%20s%C3%A1bados%20hasta%20las%2014%3A00%20hs.",
+    "logo_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
+    "vcard_url": "https://script.google.com/macros/s/AKfycbxw0K2xeU6quzBcJLDbg6IOVWKx7XlmdsANjVTJdzW-kbPJ3H2Tz6bxgfMZ1zU6aZfxRw/exec?firstName=CASTFER&lastName=BRYAN%20COLQUE&email=castfer2498%40gmail.com&cellPhone=1166746787&workPhone=1150055119&address=Bacacay%202946&org=CASTFER&title=Administrador&birthday=20200602&url=%7B%22Url%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%7D&image=%7B%22Url%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%7D&note=Ventas%20y%20servicios.%20Atenci%C3%B3n%20de%20lunes%20a%20viernes%2C%2010%3A00%20a%2018%3A00%20hs%20y%20s%C3%A1bados%20hasta%20las%2014%3A00%20hs.",
     "correo": "castfer2498@gmail.com",
     "telefono": "1166746787",
     "direccion": "Bacacay 2946",
@@ -16,7 +16,7 @@
       "apertura": "07:00:00",
       "cierre": "23:00:00"
     },
-    "compra_minima": 4,
+    "compra_minima": "4",
     "redes_sociales": {
       "facebook": "https://facebook.com/100038029245417",
       "instagram": "https://Instagram.com/cf.castfer",
@@ -820,7 +820,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "55",
+                  "valor": "54",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -870,7 +870,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "55"
+                          "stock": "54"
                         }
                       ]
                     }
@@ -2825,7 +2825,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "227",
+                  "valor": "222",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -2858,7 +2858,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "227"
+                          "stock": "222"
                         }
                       ]
                     }
@@ -2951,7 +2951,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "120",
+                  "valor": "118",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -3089,7 +3089,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "120"
+                          "stock": "118"
                         }
                       ]
                     }
@@ -3106,7 +3106,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "120"
+                          "stock": "118"
                         }
                       ]
                     }
@@ -3191,7 +3191,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "32",
+                  "valor": "31",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -3296,7 +3296,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "32"
+                          "stock": "31"
                         }
                       ]
                     }
@@ -3644,7 +3644,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "143",
+                  "valor": "141",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -3677,7 +3677,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "143"
+                          "stock": "141"
                         }
                       ]
                     }
@@ -3776,7 +3776,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "243",
+                  "valor": "241",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -3881,7 +3881,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "243"
+                          "stock": "241"
                         }
                       ]
                     }
@@ -3898,7 +3898,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "243"
+                          "stock": "241"
                         }
                       ]
                     }
@@ -3915,7 +3915,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "243"
+                          "stock": "241"
                         }
                       ]
                     }
@@ -4011,7 +4011,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "120",
+                  "valor": "119",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -4044,7 +4044,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "120"
+                          "stock": "119"
                         }
                       ]
                     }
@@ -4061,7 +4061,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "120"
+                          "stock": "119"
                         }
                       ]
                     }
@@ -4078,7 +4078,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "120"
+                          "stock": "119"
                         }
                       ]
                     }
@@ -4497,7 +4497,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "45",
+                  "valor": "44",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -4547,7 +4547,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "45"
+                          "stock": "44"
                         }
                       ]
                     }
@@ -4761,7 +4761,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "151",
+                  "valor": "150",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -4855,7 +4855,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "151"
+                          "stock": "150"
                         }
                       ]
                     }
@@ -4872,7 +4872,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "151"
+                          "stock": "150"
                         }
                       ]
                     }
@@ -5524,7 +5524,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "114",
+                  "valor": "113",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -5629,7 +5629,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "114"
+                          "stock": "113"
                         }
                       ]
                     }
@@ -5852,7 +5852,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "651",
+                  "valor": "649",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -5913,7 +5913,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "651"
+                          "stock": "649"
                         }
                       ]
                     }
@@ -5930,7 +5930,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "651"
+                          "stock": "649"
                         }
                       ]
                     }
@@ -6024,7 +6024,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "131",
+                  "valor": "130",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -6057,7 +6057,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "131"
+                          "stock": "130"
                         }
                       ]
                     }
@@ -6074,7 +6074,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "131"
+                          "stock": "130"
                         }
                       ]
                     }
@@ -7114,7 +7114,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "139",
+                  "valor": "137",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -7147,7 +7147,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "139"
+                          "stock": "137"
                         }
                       ]
                     }
@@ -7164,7 +7164,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "139"
+                          "stock": "137"
                         }
                       ]
                     }
@@ -7265,7 +7265,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "119",
+                  "valor": "114",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -7359,7 +7359,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "119"
+                          "stock": "114"
                         }
                       ]
                     }
@@ -36857,7 +36857,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "118",
+                  "valor": "116",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -36984,7 +36984,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "118"
+                          "stock": "116"
                         }
                       ]
                     }
@@ -37301,7 +37301,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "60",
+                  "valor": "56",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -37439,7 +37439,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "60"
+                          "stock": "56"
                         }
                       ]
                     }
@@ -37456,7 +37456,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "60"
+                          "stock": "56"
                         }
                       ]
                     }
@@ -37543,7 +37543,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "41",
+                  "valor": "40",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -37604,7 +37604,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "41"
+                          "stock": "40"
                         }
                       ]
                     }
@@ -37928,7 +37928,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "263",
+                  "valor": "258",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -38055,7 +38055,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "263"
+                          "stock": "258"
                         }
                       ]
                     }
@@ -38072,7 +38072,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "263"
+                          "stock": "258"
                         }
                       ]
                     }
@@ -38428,7 +38428,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "90",
+                  "valor": "88",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -38533,7 +38533,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "90"
+                          "stock": "88"
                         }
                       ]
                     }
@@ -38550,7 +38550,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "90"
+                          "stock": "88"
                         }
                       ]
                     }
@@ -38795,7 +38795,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "63",
+                  "valor": "49",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -38900,7 +38900,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "63"
+                          "stock": "49"
                         }
                       ]
                     }
@@ -38917,7 +38917,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "63"
+                          "stock": "49"
                         }
                       ]
                     }
@@ -39240,8 +39240,8 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "7",
-                  "estado": "Media"
+                  "valor": "4",
+                  "estado": "Baja"
                 },
                 "ultima_actualizacion": {
                   "label": "UPD",
@@ -39323,7 +39323,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "7"
+                          "stock": "4"
                         }
                       ]
                     }
@@ -39411,7 +39411,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "36",
+                  "valor": "34",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -39494,7 +39494,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "36"
+                          "stock": "34"
                         }
                       ]
                     }
@@ -39511,7 +39511,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "36"
+                          "stock": "34"
                         }
                       ]
                     }
@@ -39906,7 +39906,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "155",
+                  "valor": "153",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -40022,7 +40022,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "155"
+                          "stock": "153"
                         }
                       ]
                     }
@@ -40039,7 +40039,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "155"
+                          "stock": "153"
                         }
                       ]
                     }
@@ -41225,7 +41225,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "107",
+                  "valor": "95",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -41352,7 +41352,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "107"
+                          "stock": "95"
                         }
                       ]
                     }
@@ -41580,7 +41580,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "96",
+                  "valor": "93",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -41674,7 +41674,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "96"
+                          "stock": "93"
                         }
                       ]
                     }
@@ -41691,7 +41691,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "96"
+                          "stock": "93"
                         }
                       ]
                     }
@@ -41775,7 +41775,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "21",
+                  "valor": "19",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -41891,7 +41891,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "21"
+                          "stock": "19"
                         }
                       ]
                     }
@@ -41908,7 +41908,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "21"
+                          "stock": "19"
                         }
                       ]
                     }
@@ -42579,7 +42579,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "71",
+                  "valor": "69",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -42651,7 +42651,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "71"
+                          "stock": "69"
                         }
                       ]
                     }
@@ -42668,7 +42668,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "71"
+                          "stock": "69"
                         }
                       ]
                     }
@@ -43287,7 +43287,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "63",
+                  "valor": "61",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -43359,7 +43359,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "63"
+                          "stock": "61"
                         }
                       ]
                     }
@@ -43376,7 +43376,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "63"
+                          "stock": "61"
                         }
                       ]
                     }
@@ -46281,7 +46281,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "250",
+                  "valor": "249",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -46419,7 +46419,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "250"
+                          "stock": "249"
                         }
                       ]
                     }
@@ -46436,7 +46436,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "250"
+                          "stock": "249"
                         }
                       ]
                     }
@@ -47438,7 +47438,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "118",
+                  "valor": "117",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -47576,7 +47576,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "118"
+                          "stock": "117"
                         }
                       ]
                     }
@@ -48425,7 +48425,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "126",
+                  "valor": "124",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -48541,7 +48541,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "126"
+                          "stock": "124"
                         }
                       ]
                     }
@@ -49961,7 +49961,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "69",
+                  "valor": "68",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -50011,7 +50011,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "69"
+                          "stock": "68"
                         }
                       ]
                     }
@@ -50028,7 +50028,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "69"
+                          "stock": "68"
                         }
                       ]
                     }
@@ -50102,7 +50102,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "334",
+                  "valor": "333",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -50240,7 +50240,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "334"
+                          "stock": "333"
                         }
                       ]
                     }
@@ -50257,7 +50257,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "334"
+                          "stock": "333"
                         }
                       ]
                     }
@@ -51758,7 +51758,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "84",
+                  "valor": "78",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -51797,7 +51797,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "84"
+                          "stock": "78"
                         }
                       ]
                     }
@@ -53357,7 +53357,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "103",
+                  "valor": "99",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -53440,7 +53440,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "103"
+                          "stock": "99"
                         }
                       ]
                     }
@@ -53457,7 +53457,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "103"
+                          "stock": "99"
                         }
                       ]
                     }
@@ -57286,7 +57286,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "471",
+                  "valor": "469",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -57413,7 +57413,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "471"
+                          "stock": "469"
                         }
                       ]
                     }
@@ -57430,7 +57430,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "471"
+                          "stock": "469"
                         }
                       ]
                     }
@@ -60455,7 +60455,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "462",
+                  "valor": "459",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -60593,7 +60593,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "462"
+                          "stock": "459"
                         }
                       ]
                     }
@@ -60610,7 +60610,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "462"
+                          "stock": "459"
                         }
                       ]
                     }
@@ -61603,7 +61603,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "209",
+                  "valor": "208",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -61719,7 +61719,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "209"
+                          "stock": "208"
                         }
                       ]
                     }
@@ -61736,7 +61736,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "209"
+                          "stock": "208"
                         }
                       ]
                     }
@@ -62317,7 +62317,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "89",
+                  "valor": "88",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -62411,7 +62411,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "89"
+                          "stock": "88"
                         }
                       ]
                     }
@@ -62428,7 +62428,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "89"
+                          "stock": "88"
                         }
                       ]
                     }
@@ -64282,7 +64282,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "119",
+                  "valor": "115",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -64376,7 +64376,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "119"
+                          "stock": "115"
                         }
                       ]
                     }
@@ -64393,7 +64393,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "119"
+                          "stock": "115"
                         }
                       ]
                     }
@@ -64485,7 +64485,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "65",
+                  "valor": "64",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -64535,7 +64535,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "65"
+                          "stock": "64"
                         }
                       ]
                     }
@@ -64552,7 +64552,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "65"
+                          "stock": "64"
                         }
                       ]
                     }
@@ -65663,7 +65663,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "267",
+                  "valor": "265",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -65696,7 +65696,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "267"
+                          "stock": "265"
                         }
                       ]
                     }
@@ -66097,7 +66097,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "93",
+                  "valor": "81",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -66213,7 +66213,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "93"
+                          "stock": "81"
                         }
                       ]
                     }
@@ -67025,7 +67025,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "371",
+                  "valor": "365",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -67163,7 +67163,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "371"
+                          "stock": "365"
                         }
                       ]
                     }
@@ -67180,7 +67180,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "371"
+                          "stock": "365"
                         }
                       ]
                     }
@@ -67268,7 +67268,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "79",
+                  "valor": "77",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -67406,7 +67406,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "79"
+                          "stock": "77"
                         }
                       ]
                     }
@@ -67629,7 +67629,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "61",
+                  "valor": "59",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -67701,7 +67701,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "61"
+                          "stock": "59"
                         }
                       ]
                     }
@@ -69355,9 +69355,114 @@
               "guia_talles_img": "",
               "imagen": [
                 {
-                  "url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "thumbnail_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
-                  "portada": true
+                  "url": "https://drive.google.com/thumbnail?id=1JngEMPobjwwbxLtQjtIlOnIPwzZcvhVO&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1JngEMPobjwwbxLtQjtIlOnIPwzZcvhVO&sz=s600-rw",
+                  "archivo_id": "1JngEMPobjwwbxLtQjtIlOnIPwzZcvhVO",
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-08T15:19:24.849Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1ZcsER6odWS6w8Rv656yz9JasW6o65L5U&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1ZcsER6odWS6w8Rv656yz9JasW6o65L5U&sz=s600-rw",
+                  "archivo_id": "1ZcsER6odWS6w8Rv656yz9JasW6o65L5U",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-08T15:19:24.849Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1NzntCthtG7kizoXQS-iWg04BRbYsfn1p&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1NzntCthtG7kizoXQS-iWg04BRbYsfn1p&sz=s600-rw",
+                  "archivo_id": "1NzntCthtG7kizoXQS-iWg04BRbYsfn1p",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-08T15:19:24.849Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=14RatCljTtf07z3DbDBpjVCKd1FUrDmfK&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=14RatCljTtf07z3DbDBpjVCKd1FUrDmfK&sz=s600-rw",
+                  "archivo_id": "14RatCljTtf07z3DbDBpjVCKd1FUrDmfK",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-08T15:19:24.849Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1X0apdUfvuAoW1lsrgH_klb2ee-oX5DbH&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1X0apdUfvuAoW1lsrgH_klb2ee-oX5DbH&sz=s600-rw",
+                  "archivo_id": "1X0apdUfvuAoW1lsrgH_klb2ee-oX5DbH",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-08T15:19:24.849Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1j5w8d4jKtjRHl5eha34u21F-Di9c6BwX&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1j5w8d4jKtjRHl5eha34u21F-Di9c6BwX&sz=s600-rw",
+                  "archivo_id": "1j5w8d4jKtjRHl5eha34u21F-Di9c6BwX",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-08T15:19:24.849Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1d0eJCc4dAd3vj1Rzo0gGfo1Xu09cmRQJ&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1d0eJCc4dAd3vj1Rzo0gGfo1Xu09cmRQJ&sz=s600-rw",
+                  "archivo_id": "1d0eJCc4dAd3vj1Rzo0gGfo1Xu09cmRQJ",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-08T15:19:24.849Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1rBol4O7tvznAYgu4qxZafNqpFWqLPrqG&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1rBol4O7tvznAYgu4qxZafNqpFWqLPrqG&sz=s600-rw",
+                  "archivo_id": "1rBol4O7tvznAYgu4qxZafNqpFWqLPrqG",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 15,
+                  "fecha_carga": "2026-12-08T15:19:24.849Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=16CiPe5MsiPAmuzkEJ5EqZDZ_oAamjLNR&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=16CiPe5MsiPAmuzkEJ5EqZDZ_oAamjLNR&sz=s600-rw",
+                  "archivo_id": "16CiPe5MsiPAmuzkEJ5EqZDZ_oAamjLNR",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 17,
+                  "fecha_carga": "2026-12-08T15:19:24.849Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1DDlPtCejvc-8tZxnTdF21sftdMiCN2mI&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1DDlPtCejvc-8tZxnTdF21sftdMiCN2mI&sz=s600-rw",
+                  "archivo_id": "1DDlPtCejvc-8tZxnTdF21sftdMiCN2mI",
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 20,
+                  "fecha_carga": "2026-12-08T15:19:24.849Z"
                 }
               ],
               "variedad": [
@@ -69931,7 +70036,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "71",
+                  "valor": "70",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -70003,7 +70108,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "71"
+                          "stock": "70"
                         }
                       ]
                     }
@@ -70594,10 +70699,10 @@
                   "url": "https://drive.google.com/thumbnail?id=1kqZRhWshxaKbWHk0szwAYIy0uQJeu4Qj&sz=s1600-rw",
                   "thumbnail_url": "https://drive.google.com/thumbnail?id=1kqZRhWshxaKbWHk0szwAYIy0uQJeu4Qj&sz=s600-rw",
                   "archivo_id": "1kqZRhWshxaKbWHk0szwAYIy0uQJeu4Qj",
-                  "portada": false,
+                  "portada": true,
                   "tipo": "imagen",
                   "fuente": "IA_Gemini",
-                  "rol": "GALERIA",
+                  "rol": "PORTADA",
                   "orden": 14,
                   "fecha_carga": "2026-12-02T18:28:26.266Z"
                 },
@@ -70627,10 +70732,10 @@
                   "url": "https://drive.google.com/thumbnail?id=1YH-UxlIxtcnLONZV4BAS6RwH3DDTA5CK&sz=s1600-rw",
                   "thumbnail_url": "https://drive.google.com/thumbnail?id=1YH-UxlIxtcnLONZV4BAS6RwH3DDTA5CK&sz=s600-rw",
                   "archivo_id": "1YH-UxlIxtcnLONZV4BAS6RwH3DDTA5CK",
-                  "portada": true,
+                  "portada": false,
                   "tipo": "image",
                   "fuente": "IA_Gemini",
-                  "rol": "PORTADA",
+                  "rol": "GALERIA",
                   "orden": 17,
                   "fecha_carga": "2026-12-02T18:28:26.266Z"
                 }
@@ -77517,7 +77622,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "880",
+                  "valor": "877",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -77600,7 +77705,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "880"
+                          "stock": "877"
                         }
                       ]
                     }
@@ -77617,7 +77722,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "880"
+                          "stock": "877"
                         }
                       ]
                     }
@@ -77686,7 +77791,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "24",
+                  "valor": "18",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -77758,7 +77863,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "24"
+                          "stock": "18"
                         }
                       ]
                     }
@@ -77775,7 +77880,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "24"
+                          "stock": "18"
                         }
                       ]
                     }
@@ -77841,7 +77946,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "90",
+                  "valor": "81",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -77891,7 +77996,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "90"
+                          "stock": "81"
                         }
                       ]
                     }
@@ -77908,7 +78013,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "90"
+                          "stock": "81"
                         }
                       ]
                     }
@@ -89139,7 +89244,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "198",
+                  "valor": "195",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -89172,7 +89277,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "198"
+                          "stock": "195"
                         }
                       ]
                     }
@@ -89189,7 +89294,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "198"
+                          "stock": "195"
                         }
                       ]
                     }
@@ -89206,7 +89311,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "198"
+                          "stock": "195"
                         }
                       ]
                     }
@@ -92007,5 +92112,5 @@
     "banco": "MercadoPago"
   },
   "aplicar_marca_agua": false,
-  "timestamp_ms": 1796729374785
+  "timestamp_ms": 1796744683452
 }
