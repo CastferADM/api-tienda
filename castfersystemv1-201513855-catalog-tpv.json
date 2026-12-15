@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T04:57:56.542Z",
-  "timestamp_ms": 1797310764993,
+  "generated_at": "2026-12-15T12:57:55.447Z",
+  "timestamp_ms": 1797339588751,
   "stores": {
     "CASTFER": {
       "name": "CASTFER",
@@ -15204,7 +15204,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 227
+          "stock": 226
         },
         {
           "variation_id": "JOGG4505-Surtido-Surtido-JM MAYORISTA",
@@ -16567,7 +16567,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 11
+          "stock": 10
         },
         {
           "variation_id": "JOGG9674-Surtido-Surtido-JM MAYORISTA",
@@ -17146,7 +17146,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 7872
+          "stock": 7868
         },
         {
           "variation_id": "OFER4741-Surtido-Surtido-JM MAYORISTA",
@@ -17197,7 +17197,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": -12573
+          "stock": -12574
         },
         {
           "variation_id": "OFER9622-Surtido-Surtido-JM MAYORISTA",
@@ -22220,7 +22220,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 28
+          "stock": 24
         },
         {
           "variation_id": "SHOR4735-Surtido-Surtido-JM MAYORISTA",
@@ -50141,7 +50141,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 34
+          "stock": 33
         },
         {
           "variation_id": "REME5668-Surtido-Surtido-JM MAYORISTA",
@@ -51557,7 +51557,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 469
+          "stock": 454
         },
         {
           "variation_id": "PANT4903-Surtido-Surtido-JM MAYORISTA",
@@ -51991,7 +51991,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 165
+          "stock": 164
         },
         {
           "variation_id": "CHOM2790-Surtido-Surtido-JM MAYORISTA",
@@ -52174,7 +52174,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 115
+          "stock": 114
         },
         {
           "variation_id": "BERM2335-Surtido-Surtido-JM MAYORISTA",
@@ -53966,7 +53966,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 271
+          "stock": 270
         },
         {
           "variation_id": "SHOR6862-Surtido-Surtido-JM MAYORISTA",
@@ -54159,7 +54159,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 39
+          "stock": 38
         },
         {
           "variation_id": "CONJ9496-Surtido-Surtido-JM MAYORISTA",
@@ -54474,7 +54474,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 251
+          "stock": 249
         },
         {
           "variation_id": "MUSC6510-Surtido-Surtido-JM MAYORISTA",
@@ -54921,7 +54921,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 187
+          "stock": 186
         },
         {
           "variation_id": "SHOR5525-Surtido-Surtido-JM MAYORISTA",
@@ -55439,7 +55439,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 166
+          "stock": 164
         },
         {
           "variation_id": "BERM2688-Surtido-Surtido-JM MAYORISTA",
@@ -83845,6 +83845,47 @@
       "departamento": "",
       "observacion": "",
       "direccion": ""
+    },
+    {
+      "CLIENTE_ID": "0acc8fd8",
+      "CLASIFICACION": "COMPLETO",
+      "NOMBRE_COMPLETO": "Felipe Maximiliano Morán",
+      "CELULAR": "+54 9 3777 41-9339",
+      "CORREO_ELECTRONICO": "maxzapador@gmail.com",
+      "CUIT_DNI": "36057034",
+      "CONDICION_FISCAL": "Consumidor Final",
+      "TIPO_ENVIO": "SUCURSAL",
+      "AGENCIA_ENVIO": "VIA CARGO",
+      "CODIGO_POSTAL": "3450",
+      "PROVINCIA": "Corrientes",
+      "MUNICIPIO": "",
+      "LOCALIDAD": "Goya",
+      "CALLE": "",
+      "NUMERO": "",
+      "PISO": "",
+      "DEPARTAMENTO": "",
+      "OBSERVACION": "Sucursal vía Cargo Av neustad 291",
+      "id": "0acc8fd8",
+      "name": "Felipe Maximiliano Morán",
+      "phone": "+54 9 3777 41-9339",
+      "celular": "+54 9 3777 41-9339",
+      "email": "maxzapador@gmail.com",
+      "correo": "maxzapador@gmail.com",
+      "cuit_dni": "36057034",
+      "condicion_fiscal": "Consumidor Final",
+      "clasificacion": "COMPLETO",
+      "tipo_envio": "SUCURSAL",
+      "agencia_envio": "VIA CARGO",
+      "codigo_postal": "3450",
+      "provincia": "Corrientes",
+      "municipio": "",
+      "localidad": "Goya",
+      "calle": "",
+      "numero": "",
+      "piso": "",
+      "departamento": "",
+      "observacion": "Sucursal vía Cargo Av neustad 291",
+      "direccion": "Goya, Corrientes"
     }
   ],
   "customers": [
@@ -112014,6 +112055,47 @@
       "departamento": "",
       "observacion": "",
       "direccion": ""
+    },
+    {
+      "CLIENTE_ID": "0acc8fd8",
+      "CLASIFICACION": "COMPLETO",
+      "NOMBRE_COMPLETO": "Felipe Maximiliano Morán",
+      "CELULAR": "+54 9 3777 41-9339",
+      "CORREO_ELECTRONICO": "maxzapador@gmail.com",
+      "CUIT_DNI": "36057034",
+      "CONDICION_FISCAL": "Consumidor Final",
+      "TIPO_ENVIO": "SUCURSAL",
+      "AGENCIA_ENVIO": "VIA CARGO",
+      "CODIGO_POSTAL": "3450",
+      "PROVINCIA": "Corrientes",
+      "MUNICIPIO": "",
+      "LOCALIDAD": "Goya",
+      "CALLE": "",
+      "NUMERO": "",
+      "PISO": "",
+      "DEPARTAMENTO": "",
+      "OBSERVACION": "Sucursal vía Cargo Av neustad 291",
+      "id": "0acc8fd8",
+      "name": "Felipe Maximiliano Morán",
+      "phone": "+54 9 3777 41-9339",
+      "celular": "+54 9 3777 41-9339",
+      "email": "maxzapador@gmail.com",
+      "correo": "maxzapador@gmail.com",
+      "cuit_dni": "36057034",
+      "condicion_fiscal": "Consumidor Final",
+      "clasificacion": "COMPLETO",
+      "tipo_envio": "SUCURSAL",
+      "agencia_envio": "VIA CARGO",
+      "codigo_postal": "3450",
+      "provincia": "Corrientes",
+      "municipio": "",
+      "localidad": "Goya",
+      "calle": "",
+      "numero": "",
+      "piso": "",
+      "departamento": "",
+      "observacion": "Sucursal vía Cargo Av neustad 291",
+      "direccion": "Goya, Corrientes"
     }
   ],
   "paymentMethods": [
