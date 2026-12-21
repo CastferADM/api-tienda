@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T19:27:54.314Z",
-  "timestamp_ms": 1797881368610,
+  "generated_at": "2026-12-21T23:42:57.905Z",
+  "timestamp_ms": 1797896707121,
   "stores": {
     "CASTFER": {
       "name": "CASTFER",
@@ -3331,7 +3331,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 120
+          "stock": 119
         },
         {
           "variation_id": "BERM9381-Surtido-Surtido-JM MAYORISTA",
@@ -15204,7 +15204,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 203
+          "stock": 202
         },
         {
           "variation_id": "JOGG4505-Surtido-Surtido-JM MAYORISTA",
@@ -17146,7 +17146,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 7646
+          "stock": 7639
         },
         {
           "variation_id": "OFER4741-Surtido-Surtido-JM MAYORISTA",
@@ -21865,7 +21865,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 107
+          "stock": 101
         },
         {
           "variation_id": "SHOR1681-Surtido-Surtido-JM MAYORISTA",
@@ -22220,7 +22220,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": -1
+          "stock": 52
         },
         {
           "variation_id": "SHOR4735-Surtido-Surtido-JM MAYORISTA",
@@ -51862,7 +51862,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 27
+          "stock": 21
         },
         {
           "variation_id": "CHOM5183-Surtido-Surtido-JM MAYORISTA",
@@ -52113,7 +52113,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 86
+          "stock": 85
         },
         {
           "variation_id": "CONJ4807-Surtido-Surtido-JM MAYORISTA",
@@ -53586,7 +53586,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 71
+          "stock": 70
         },
         {
           "variation_id": "CHOM1020-Surtido-Surtido-JM MAYORISTA",
@@ -54413,7 +54413,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 174
+          "stock": 173
         },
         {
           "variation_id": "PANT7163-Surtido-Surtido-JM MAYORISTA",
@@ -55439,7 +55439,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 127
+          "stock": 121
         },
         {
           "variation_id": "BERM2688-Surtido-Surtido-JM MAYORISTA",
@@ -55683,7 +55683,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 63
+          "stock": 61
         },
         {
           "variation_id": "CONJ7910-Surtido-Surtido-JM MAYORISTA",
@@ -56089,7 +56089,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 103
+          "stock": 93
         },
         {
           "variation_id": "BERM2436-Surtido-Surtido-JM MAYORISTA",
@@ -85048,6 +85048,47 @@
       "departamento": "",
       "observacion": "",
       "direccion": "Saavedra, Buenos Aires"
+    },
+    {
+      "CLIENTE_ID": "d81385f2",
+      "CLASIFICACION": "COMPLETO",
+      "NOMBRE_COMPLETO": "Vanesa gomez",
+      "CELULAR": "+54 9 3462 61-5310",
+      "CORREO_ELECTRONICO": "vg982494@gmail.com",
+      "CUIT_DNI": "25852328",
+      "CONDICION_FISCAL": "Consumidor Final",
+      "TIPO_ENVIO": "SUCURSAL",
+      "AGENCIA_ENVIO": "VIA CARGO",
+      "CODIGO_POSTAL": "2600",
+      "PROVINCIA": "Santa Fe",
+      "MUNICIPIO": "",
+      "LOCALIDAD": "Venado tuerto",
+      "CALLE": "",
+      "NUMERO": "",
+      "PISO": "",
+      "DEPARTAMENTO": "",
+      "OBSERVACION": "",
+      "id": "d81385f2",
+      "name": "Vanesa gomez",
+      "phone": "+54 9 3462 61-5310",
+      "celular": "+54 9 3462 61-5310",
+      "email": "vg982494@gmail.com",
+      "correo": "vg982494@gmail.com",
+      "cuit_dni": "25852328",
+      "condicion_fiscal": "Consumidor Final",
+      "clasificacion": "COMPLETO",
+      "tipo_envio": "SUCURSAL",
+      "agencia_envio": "VIA CARGO",
+      "codigo_postal": "2600",
+      "provincia": "Santa Fe",
+      "municipio": "",
+      "localidad": "Venado tuerto",
+      "calle": "",
+      "numero": "",
+      "piso": "",
+      "departamento": "",
+      "observacion": "",
+      "direccion": "Venado tuerto, Santa Fe"
     }
   ],
   "customers": [
@@ -113750,6 +113791,47 @@
       "departamento": "",
       "observacion": "",
       "direccion": "Saavedra, Buenos Aires"
+    },
+    {
+      "CLIENTE_ID": "d81385f2",
+      "CLASIFICACION": "COMPLETO",
+      "NOMBRE_COMPLETO": "Vanesa gomez",
+      "CELULAR": "+54 9 3462 61-5310",
+      "CORREO_ELECTRONICO": "vg982494@gmail.com",
+      "CUIT_DNI": "25852328",
+      "CONDICION_FISCAL": "Consumidor Final",
+      "TIPO_ENVIO": "SUCURSAL",
+      "AGENCIA_ENVIO": "VIA CARGO",
+      "CODIGO_POSTAL": "2600",
+      "PROVINCIA": "Santa Fe",
+      "MUNICIPIO": "",
+      "LOCALIDAD": "Venado tuerto",
+      "CALLE": "",
+      "NUMERO": "",
+      "PISO": "",
+      "DEPARTAMENTO": "",
+      "OBSERVACION": "",
+      "id": "d81385f2",
+      "name": "Vanesa gomez",
+      "phone": "+54 9 3462 61-5310",
+      "celular": "+54 9 3462 61-5310",
+      "email": "vg982494@gmail.com",
+      "correo": "vg982494@gmail.com",
+      "cuit_dni": "25852328",
+      "condicion_fiscal": "Consumidor Final",
+      "clasificacion": "COMPLETO",
+      "tipo_envio": "SUCURSAL",
+      "agencia_envio": "VIA CARGO",
+      "codigo_postal": "2600",
+      "provincia": "Santa Fe",
+      "municipio": "",
+      "localidad": "Venado tuerto",
+      "calle": "",
+      "numero": "",
+      "piso": "",
+      "departamento": "",
+      "observacion": "",
+      "direccion": "Venado tuerto, Santa Fe"
     }
   ],
   "paymentMethods": [
