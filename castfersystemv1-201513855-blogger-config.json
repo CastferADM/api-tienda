@@ -2,12 +2,12 @@
   "status": "0",
   "message": "Éxito (Bridge V3 + Smart API)",
   "pagina_url": "https://cast-fer.blogspot.com",
-  "pagina_logo": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&amp;fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
+  "pagina_logo": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
   "pagina_tienda": {
     "tienda_id": "CASTFER",
     "descripcion": "Distribuidora mayorista de Indumentaria y Lencería importada al mejor precio y calidad",
-    "logo_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&amp;fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
-    "vcard_url": "https://script.google.com/macros/s/AKfycbxw0K2xeU6quzBcJLDbg6IOVWKx7XlmdsANjVTJdzW-kbPJ3H2Tz6bxgfMZ1zU6aZfxRw/exec?firstName=CASTFER&lastName=BRYAN%20COLQUE&email=castfer2498%40gmail.com&cellPhone=1132264462&workPhone=1150055119&address=Bacacay%202946&org=CASTFER&title=Administrador&birthday=20200602&url=%7B%22Url%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%7D&image=%7B%22Url%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%7D&note=Ventas%20y%20servicios.%20Atenci%C3%B3n%20de%20lunes%20a%20viernes%2C%2010%3A00%20a%2018%3A00%20hs%20y%20s%C3%A1bados%20hasta%20las%2014%3A00%20hs.",
+    "logo_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_TIENDAS&fileName=BD_TIENDAS_Images%2FCASTFER.LOGOTIPO.023342.png",
+    "vcard_url": "https://script.google.com/macros/s/AKfycbxw0K2xeU6quzBcJLDbg6IOVWKx7XlmdsANjVTJdzW-kbPJ3H2Tz6bxgfMZ1zU6aZfxRw/exec?firstName=CASTFER&lastName=BRYAN%20COLQUE&email=castfer2498%40gmail.com&cellPhone=1166746787&workPhone=1150055119&address=Bacacay%202946&org=CASTFER&title=Administrador&birthday=20200602&url=%7B%22Url%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.castfer.com.ar%22%7D&image=%7B%22Url%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%2C%22LinkText%22%3A%22https%3A%2F%2Fwww.appsheet.com%2Ftemplate%2Fgettablefileurl%3FappName%3DCASTFERSYSTEMV1-201513855%26tableName%3DBD_TIENDAS%26fileName%3DBD_TIENDAS_Images%252FCASTFER.LOGOTIPO.023342.png%22%7D&note=Ventas%20y%20servicios.%20Atenci%C3%B3n%20de%20lunes%20a%20viernes%2C%2010%3A00%20a%2018%3A00%20hs%20y%20s%C3%A1bados%20hasta%20las%2014%3A00%20hs.",
     "correo": "castfer2498@gmail.com",
     "telefono": "1166746787",
     "direccion": "Bacacay 2946",
@@ -16,7 +16,7 @@
       "apertura": "07:00:00",
       "cierre": "23:00:00"
     },
-    "compra_minima": 4,
+    "compra_minima": "4",
     "redes_sociales": {
       "facebook": "https://facebook.com/100038029245417",
       "instagram": "https://Instagram.com/cf.castfer",
@@ -1304,7 +1304,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "40",
+                  "valor": "34",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -1337,7 +1337,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "40"
+                          "stock": "34"
                         }
                       ]
                     }
@@ -1354,7 +1354,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "40"
+                          "stock": "34"
                         }
                       ]
                     }
@@ -2332,7 +2332,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "146",
+                  "valor": "142",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -2365,7 +2365,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "146"
+                          "stock": "142"
                         }
                       ]
                     }
@@ -2382,7 +2382,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "146"
+                          "stock": "142"
                         }
                       ]
                     }
@@ -2399,7 +2399,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "146"
+                          "stock": "142"
                         }
                       ]
                     }
@@ -2488,7 +2488,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "49",
+                  "valor": "46",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -2615,7 +2615,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "49"
+                          "stock": "46"
                         }
                       ]
                     }
@@ -3359,7 +3359,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "98",
+                  "valor": "97",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -3464,7 +3464,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "98"
+                          "stock": "97"
                         }
                       ]
                     }
@@ -3557,7 +3557,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "113",
+                  "valor": "97",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -3695,7 +3695,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "113"
+                          "stock": "97"
                         }
                       ]
                     }
@@ -4181,7 +4181,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "120",
+                  "valor": "119",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -4286,7 +4286,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "120"
+                          "stock": "119"
                         }
                       ]
                     }
@@ -4303,7 +4303,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "120"
+                          "stock": "119"
                         }
                       ]
                     }
@@ -4320,7 +4320,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "120"
+                          "stock": "119"
                         }
                       ]
                     }
@@ -5037,7 +5037,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "93",
+                  "valor": "90",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -5070,7 +5070,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "93"
+                          "stock": "90"
                         }
                       ]
                     }
@@ -5281,7 +5281,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "128",
+                  "valor": "127",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -5353,7 +5353,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "128"
+                          "stock": "127"
                         }
                       ]
                     }
@@ -5441,7 +5441,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "87",
+                  "valor": "85",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -5535,7 +5535,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "87"
+                          "stock": "85"
                         }
                       ]
                     }
@@ -5552,7 +5552,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "87"
+                          "stock": "85"
                         }
                       ]
                     }
@@ -6070,7 +6070,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "97",
+                  "valor": "94",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -6153,7 +6153,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "97"
+                          "stock": "94"
                         }
                       ]
                     }
@@ -6582,7 +6582,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "633",
+                  "valor": "632",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -6643,7 +6643,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "633"
+                          "stock": "632"
                         }
                       ]
                     }
@@ -6660,7 +6660,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "633"
+                          "stock": "632"
                         }
                       ]
                     }
@@ -7939,7 +7939,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "57",
+                  "valor": "56",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -8000,7 +8000,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "57"
+                          "stock": "56"
                         }
                       ]
                     }
@@ -8017,7 +8017,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "57"
+                          "stock": "56"
                         }
                       ]
                     }
@@ -8118,7 +8118,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "12",
+                  "valor": "10",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -8212,7 +8212,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "12"
+                          "stock": "10"
                         }
                       ]
                     }
@@ -8284,7 +8284,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "40",
+                  "valor": "39",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -8356,7 +8356,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "40"
+                          "stock": "39"
                         }
                       ]
                     }
@@ -9216,7 +9216,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "20",
+                  "valor": "19",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -9266,7 +9266,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "20"
+                          "stock": "19"
                         }
                       ]
                     }
@@ -11538,7 +11538,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "18",
+                  "valor": "17",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -11588,7 +11588,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "18"
+                          "stock": "17"
                         }
                       ]
                     }
@@ -38072,7 +38072,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "70",
+                  "valor": "68",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -38199,7 +38199,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "70"
+                          "stock": "68"
                         }
                       ]
                     }
@@ -39143,7 +39143,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "43",
+                  "valor": "40",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -39270,7 +39270,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "43"
+                          "stock": "40"
                         }
                       ]
                     }
@@ -39287,7 +39287,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "43"
+                          "stock": "40"
                         }
                       ]
                     }
@@ -40209,7 +40209,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "21",
+                  "valor": "19",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -40347,7 +40347,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "21"
+                          "stock": "19"
                         }
                       ]
                     }
@@ -41101,7 +41101,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "351",
+                  "valor": "350",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -41217,7 +41217,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "351"
+                          "stock": "350"
                         }
                       ]
                     }
@@ -41234,7 +41234,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "351"
+                          "stock": "350"
                         }
                       ]
                     }
@@ -42211,7 +42211,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "106",
+                  "valor": "105",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -42316,7 +42316,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "106"
+                          "stock": "105"
                         }
                       ]
                     }
@@ -42333,7 +42333,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "106"
+                          "stock": "105"
                         }
                       ]
                     }
@@ -42879,7 +42879,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "84",
+                  "valor": "83",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -42973,7 +42973,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "84"
+                          "stock": "83"
                         }
                       ]
                     }
@@ -42990,7 +42990,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "84"
+                          "stock": "83"
                         }
                       ]
                     }
@@ -43547,7 +43547,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "55",
+                  "valor": "51",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -43630,7 +43630,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "55"
+                          "stock": "51"
                         }
                       ]
                     }
@@ -43647,7 +43647,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "55"
+                          "stock": "51"
                         }
                       ]
                     }
@@ -48886,7 +48886,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "105",
+                  "valor": "104",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -49024,7 +49024,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "105"
+                          "stock": "104"
                         }
                       ]
                     }
@@ -49873,7 +49873,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "69",
+                  "valor": "68",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -49989,7 +49989,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "69"
+                          "stock": "68"
                         }
                       ]
                     }
@@ -53080,7 +53080,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "194",
+                  "valor": "191",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -53174,7 +53174,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "194"
+                          "stock": "191"
                         }
                       ]
                     }
@@ -54856,7 +54856,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "32",
+                  "valor": "30",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -54939,7 +54939,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "32"
+                          "stock": "30"
                         }
                       ]
                     }
@@ -54956,7 +54956,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "32"
+                          "stock": "30"
                         }
                       ]
                     }
@@ -56415,7 +56415,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "66",
+                  "valor": "65",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -56509,7 +56509,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "66"
+                          "stock": "65"
                         }
                       ]
                     }
@@ -56598,7 +56598,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "6",
+                  "valor": "5",
                   "estado": "Media"
                 },
                 "ultima_actualizacion": {
@@ -56681,7 +56681,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "6"
+                          "stock": "5"
                         }
                       ]
                     }
@@ -56698,7 +56698,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "6"
+                          "stock": "5"
                         }
                       ]
                     }
@@ -57074,7 +57074,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "46",
+                  "valor": "45",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -57124,7 +57124,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "46"
+                          "stock": "45"
                         }
                       ]
                     }
@@ -57141,7 +57141,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "46"
+                          "stock": "45"
                         }
                       ]
                     }
@@ -57820,7 +57820,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "56",
+                  "valor": "55",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -57958,7 +57958,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "56"
+                          "stock": "55"
                         }
                       ]
                     }
@@ -65402,7 +65402,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "203",
+                  "valor": "202",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -65507,7 +65507,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "203"
+                          "stock": "202"
                         }
                       ]
                     }
@@ -65524,7 +65524,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "203"
+                          "stock": "202"
                         }
                       ]
                     }
@@ -66049,7 +66049,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "70",
+                  "valor": "66",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -66143,7 +66143,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "70"
+                          "stock": "66"
                         }
                       ]
                     }
@@ -66160,7 +66160,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "70"
+                          "stock": "66"
                         }
                       ]
                     }
@@ -66243,7 +66243,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "13",
+                  "valor": "12",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -66337,7 +66337,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "13"
+                          "stock": "12"
                         }
                       ]
                     }
@@ -66354,7 +66354,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "13"
+                          "stock": "12"
                         }
                       ]
                     }
@@ -66365,6 +66365,118 @@
             },
             {
               "codigo": 723,
+              "categoria": "Remera",
+              "nombre": "REME4510",
+              "carpeta_id": "1EQYeWb8d0uzIo3n_JMBIgwDR1dEyl0DQ",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Remera Lisa"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "MODERN & ESSENTIAL"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "Hombre",
+                  "icono": "♂️"
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "Adulto",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Liso"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Algodon Premium"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "VERANO",
+                  "icono": "☀️"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": [
+                    "Surtido",
+                    "M",
+                    "L",
+                    "XL",
+                    "2XL"
+                  ]
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": [
+                    {
+                      "nombre": "Surtido",
+                      "hex": "#FF69B4-800080"
+                    },
+                    {
+                      "nombre": "Negro",
+                      "hex": "#000000"
+                    },
+                    {
+                      "nombre": "Arena",
+                      "hex": "#C2B280"
+                    },
+                    {
+                      "nombre": "Blanco",
+                      "hex": "#FFFFFF"
+                    }
+                  ]
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "60",
+                  "estado": "Alta"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "22-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1166746787,
+                  "url": "https://wa.me/5491166746787?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20REME4510%0A%F0%9F%94%B9%20Modelo%3A%20Remera%20Lisa%0A%F0%9F%94%B9%20Marca%3A%20MODERN%20%26%20ESSENTIAL%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20Hombre%0A%F0%9F%94%B9%20Edad%3A%20Adulto%0A%F0%9F%94%B9%20Talles%3A%20Surtido%2C%20M%2C%20L%2C%20XL%2C%202XL"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
+                  "thumbnail_url": "https://www.appsheet.com/template/gettablefileurl?appName=CASTFERSYSTEMV1-201513855&tableName=BD_CONFIGURACION_GENERAL&fileName=BD_CONFIGURACION_GENERAL_Images%2FSkypia%20Underwear.SIN_IMAGEN.031857.png",
+                  "portada": true
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 13000,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "60"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "upd": "2026-12-22T08:00:00.000Z"
+            },
+            {
+              "codigo": 724,
               "categoria": "Remera",
               "nombre": "REME4744",
               "carpeta_id": "1xt_EMtVMMFRZWdepPzrufeTBTXHu5vN1",
@@ -66523,7 +66635,7 @@
               "upd": "2026-08-11T07:00:00.000Z"
             },
             {
-              "codigo": 725,
+              "codigo": 726,
               "categoria": "Remera",
               "nombre": "REME4747",
               "carpeta_id": "1rLokcGOxcSmu7ZW2gyHWDhrrzOHGwrE8",
@@ -66718,7 +66830,7 @@
               "upd": "2025-09-07T07:00:00.000Z"
             },
             {
-              "codigo": 726,
+              "codigo": 727,
               "categoria": "Remera",
               "nombre": "REME4798",
               "carpeta_id": "1ugn-3kHzOIpkRuE0sr5dR20PT9Lo62OS",
@@ -66864,7 +66976,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 727,
+              "codigo": 728,
               "categoria": "Remera",
               "nombre": "REME5487",
               "carpeta_id": "1qK4GBYKPGCiJI8CHgD-m55zHjH4O6Zqs",
@@ -67087,7 +67199,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 728,
+              "codigo": 729,
               "categoria": "Remera",
               "nombre": "REME5523",
               "carpeta_id": "1Z5YEyYuGDbKZAcqiM9breZZdqvsnL9SH",
@@ -67243,7 +67355,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 729,
+              "codigo": 730,
               "categoria": "Remera",
               "nombre": "REME5666",
               "carpeta_id": "11OA9PPmvxuMR045wBCDn_bwcxy9En8u2",
@@ -67364,7 +67476,7 @@
               "upd": "2025-12-12T08:00:00.000Z"
             },
             {
-              "codigo": 731,
+              "codigo": 732,
               "categoria": "Remera",
               "nombre": "REME5668",
               "carpeta_id": "1yt5fsS3E_NucZEulctdsm5FW2hDIslTa",
@@ -67566,7 +67678,7 @@
               "upd": "2026-08-09T07:00:00.000Z"
             },
             {
-              "codigo": 733,
+              "codigo": 734,
               "categoria": "Remera",
               "nombre": "REME5765",
               "carpeta_id": "1YWklzdYM8NdJzhAHBbfbuop2FuXgkZ0Z",
@@ -67624,7 +67736,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "178",
+                  "valor": "170",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -67707,7 +67819,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "178"
+                          "stock": "170"
                         }
                       ]
                     }
@@ -67717,7 +67829,7 @@
               "upd": "2026-12-04T08:00:00.000Z"
             },
             {
-              "codigo": 734,
+              "codigo": 735,
               "categoria": "Remera",
               "nombre": "REME5991",
               "carpeta_id": "1BQd_JxznFlxPmsvKdEFCj7fq9lciWXCD",
@@ -67908,7 +68020,7 @@
               "upd": "2026-08-09T07:00:00.000Z"
             },
             {
-              "codigo": 736,
+              "codigo": 737,
               "categoria": "Remera",
               "nombre": "REME6020",
               "carpeta_id": "1fzC0xhdMBsRagIvBiM4pYTz4wctnsPOj",
@@ -68031,7 +68143,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 737,
+              "codigo": 738,
               "categoria": "Remera",
               "nombre": "REME6130",
               "carpeta_id": "1GdEF5iScJ9tv9WDim6ELdt2PLlOnJVfB",
@@ -68234,7 +68346,7 @@
               "upd": "2026-11-18T08:00:00.000Z"
             },
             {
-              "codigo": 738,
+              "codigo": 739,
               "categoria": "Remera",
               "nombre": "REME6464",
               "carpeta_id": "1dvbA-hvfHRUmq74y0pJ6o8gLADbtqPAD",
@@ -68480,7 +68592,7 @@
               "upd": "2026-08-10T07:00:00.000Z"
             },
             {
-              "codigo": 740,
+              "codigo": 741,
               "categoria": "Remera",
               "nombre": "REME6511",
               "carpeta_id": "1pBik-TcALTvgOrl9t6SY3L0pcrNk5Jd_",
@@ -68557,7 +68669,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "182",
+                  "valor": "181",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -68596,7 +68708,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "182"
+                          "stock": "181"
                         }
                       ]
                     }
@@ -68613,7 +68725,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "182"
+                          "stock": "181"
                         }
                       ]
                     }
@@ -68623,7 +68735,7 @@
               "upd": "2026-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 742,
+              "codigo": 743,
               "categoria": "Remera",
               "nombre": "REME6930",
               "carpeta_id": "1xtzio7yGwEQszaCoSgDGIDwfHxnK-Tsn",
@@ -68814,7 +68926,7 @@
               "upd": "2025-09-07T07:00:00.000Z"
             },
             {
-              "codigo": 743,
+              "codigo": 744,
               "categoria": "Remera",
               "nombre": "REME7823",
               "carpeta_id": "1R5sANORdlEG5OpmLhcUkQByv4i8gpryo",
@@ -68967,7 +69079,7 @@
               "upd": "2025-10-27T07:00:00.000Z"
             },
             {
-              "codigo": 744,
+              "codigo": 745,
               "categoria": "Remera",
               "nombre": "REME7845",
               "carpeta_id": "1hcYu33Q2Kxt0Txhm56MeJhjC8UvY4DII",
@@ -69201,7 +69313,7 @@
               "upd": "2026-11-21T08:00:00.000Z"
             },
             {
-              "codigo": 746,
+              "codigo": 747,
               "categoria": "Remera",
               "nombre": "REME7888",
               "carpeta_id": "1hjrMc42l5cFxXEuO8rBJ9oUXHMK5Pmy8",
@@ -69279,7 +69391,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "26",
+                  "valor": "22",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -69417,7 +69529,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "26"
+                          "stock": "22"
                         }
                       ]
                     }
@@ -69427,7 +69539,7 @@
               "upd": "2026-11-30T08:00:00.000Z"
             },
             {
-              "codigo": 747,
+              "codigo": 748,
               "categoria": "Remera",
               "nombre": "REME8635",
               "carpeta_id": "1-wsNX9U4Fsw_AL0wioAggDz3wqwnXfYw",
@@ -69563,7 +69675,7 @@
               "upd": "2025-12-12T08:00:00.000Z"
             },
             {
-              "codigo": 748,
+              "codigo": 749,
               "categoria": "Remera",
               "nombre": "REME8708",
               "carpeta_id": "1kMOIT1D4_Rnz_j8_kL4EqRyqW3SacTUV",
@@ -69722,7 +69834,7 @@
               "upd": "2025-12-12T08:00:00.000Z"
             },
             {
-              "codigo": 749,
+              "codigo": 750,
               "categoria": "Remera",
               "nombre": "REME8926",
               "carpeta_id": "1DrfQ2lJrKMAtSPoQcarl295pMWgKlvdc",
@@ -69913,7 +70025,7 @@
               "upd": "2026-08-10T07:00:00.000Z"
             },
             {
-              "codigo": 751,
+              "codigo": 752,
               "categoria": "Remera",
               "nombre": "REME9053",
               "carpeta_id": "1ygILi37lAQQfZbjt7018fTrnqgLT6vrX",
@@ -70067,7 +70179,7 @@
               "upd": "2026-08-10T07:00:00.000Z"
             },
             {
-              "codigo": 753,
+              "codigo": 754,
               "categoria": "Remera",
               "nombre": "REME9534",
               "carpeta_id": "1BM2DJtvNfvnOKJsVLvNzGBLIUtC6G_it",
@@ -70144,7 +70256,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "99",
+                  "valor": "96",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -70282,7 +70394,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "99"
+                          "stock": "96"
                         }
                       ]
                     }
@@ -70299,7 +70411,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "99"
+                          "stock": "96"
                         }
                       ]
                     }
@@ -70309,7 +70421,7 @@
               "upd": "2026-11-16T08:00:00.000Z"
             },
             {
-              "codigo": 755,
+              "codigo": 756,
               "categoria": "Remera",
               "nombre": "REME9880",
               "carpeta_id": "1jbA0cCdYCgK_fWhL2dkQCQGz3plRtNO4",
@@ -70439,7 +70551,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/sacoo_blazer.svg",
           "producto": [
             {
-              "codigo": 756,
+              "codigo": 757,
               "categoria": "Sacoo Blazer",
               "nombre": "SACO5319",
               "carpeta_id": "18_9dBRsV8tVqgSCcuQVK5pFyni9VhSYa",
@@ -70581,7 +70693,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/short.svg",
           "producto": [
             {
-              "codigo": 757,
+              "codigo": 758,
               "categoria": "Short",
               "nombre": "SHOR1381",
               "carpeta_id": "10lD0BjGynmgKfZWh5yVr5DDuCPLbkzAY",
@@ -70654,7 +70766,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "125",
+                  "valor": "124",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -70687,7 +70799,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "125"
+                          "stock": "124"
                         }
                       ]
                     }
@@ -70704,7 +70816,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "125"
+                          "stock": "124"
                         }
                       ]
                     }
@@ -70714,7 +70826,7 @@
               "upd": "2026-12-17T08:00:00.000Z"
             },
             {
-              "codigo": 759,
+              "codigo": 760,
               "categoria": "Short",
               "nombre": "SHOR1681",
               "carpeta_id": "1CNQsqjjcBM3qCTxi-1oE6lg4XJ1xYONV",
@@ -70874,7 +70986,7 @@
               "upd": "2025-09-22T07:00:00.000Z"
             },
             {
-              "codigo": 760,
+              "codigo": 761,
               "categoria": "Short",
               "nombre": "SHOR1954",
               "carpeta_id": "1iqUxVU5VvN4XiHNEZK0IM6GIhmXdRXj5",
@@ -70947,7 +71059,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "180",
+                  "valor": "179",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -71052,7 +71164,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "180"
+                          "stock": "179"
                         }
                       ]
                     }
@@ -71062,7 +71174,7 @@
               "upd": "2025-08-17T07:00:00.000Z"
             },
             {
-              "codigo": 761,
+              "codigo": 762,
               "categoria": "Short",
               "nombre": "SHOR2406",
               "carpeta_id": "1aw_eimlWYrjNTRmuPm_qoxHS1Q8WOhSJ",
@@ -71159,7 +71271,7 @@
               "upd": "2025-10-26T07:00:00.000Z"
             },
             {
-              "codigo": 763,
+              "codigo": 764,
               "categoria": "Short",
               "nombre": "SHOR2847",
               "carpeta_id": "1zRb8S5wyxNssLLALb5PkPb4DsocXhYGc",
@@ -71332,7 +71444,7 @@
               "upd": "2025-08-25T07:00:00.000Z"
             },
             {
-              "codigo": 764,
+              "codigo": 765,
               "categoria": "Short",
               "nombre": "SHOR3080",
               "carpeta_id": "1HaGRbSbY_ov-bFAIyM8cmvZHAlMp7sBd",
@@ -71393,7 +71505,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "45",
+                  "valor": "43",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -71426,7 +71538,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "45"
+                          "stock": "43"
                         }
                       ]
                     }
@@ -71436,7 +71548,7 @@
               "upd": "2025-12-22T08:00:00.000Z"
             },
             {
-              "codigo": 765,
+              "codigo": 766,
               "categoria": "Short",
               "nombre": "SHOR3395",
               "carpeta_id": "1ZbibYjXeQDM6cJleOlJKTXt2ohGLmZeZ",
@@ -71493,7 +71605,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "429",
+                  "valor": "427",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -71631,7 +71743,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "429"
+                          "stock": "427"
                         }
                       ]
                     }
@@ -71641,7 +71753,7 @@
               "upd": "2026-12-04T08:00:00.000Z"
             },
             {
-              "codigo": 766,
+              "codigo": 767,
               "categoria": "Short",
               "nombre": "SHOR4255",
               "carpeta_id": "1yUTGNgq-SPGccGa7In63XGrWoSA2ZeIW",
@@ -71853,7 +71965,7 @@
               "upd": "2026-12-14T08:00:00.000Z"
             },
             {
-              "codigo": 767,
+              "codigo": 768,
               "categoria": "Short",
               "nombre": "SHOR4735",
               "carpeta_id": "1zCmnkFI4c7m68gBD23Vtwo2rp917kpaC",
@@ -71991,7 +72103,7 @@
               "upd": "2026-01-23T08:00:00.000Z"
             },
             {
-              "codigo": 768,
+              "codigo": 769,
               "categoria": "Short",
               "nombre": "SHOR4900",
               "carpeta_id": "1WeGp_dDS0A7ie7mdwVz0UKsV4RhnMs4G",
@@ -72213,7 +72325,7 @@
               "upd": "2025-08-17T07:00:00.000Z"
             },
             {
-              "codigo": 769,
+              "codigo": 770,
               "categoria": "Short",
               "nombre": "SHOR5525",
               "carpeta_id": "1v65FLV9I5JWFXaZAA4G6OmifhvuQBu4u",
@@ -72382,7 +72494,7 @@
               "upd": "2026-12-04T08:00:00.000Z"
             },
             {
-              "codigo": 770,
+              "codigo": 771,
               "categoria": "Short",
               "nombre": "SHOR5755",
               "carpeta_id": "1-yHo9yRfNGqjepZ1q--MMjSwvNc6MnU8",
@@ -72452,8 +72564,8 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "0",
-                  "estado": "Baja"
+                  "valor": "35",
+                  "estado": "Alta"
                 },
                 "ultima_actualizacion": {
                   "label": "UPD",
@@ -72518,13 +72630,23 @@
                   "precio": 11500,
                   "variedad": "Docena",
                   "minima": 12,
-                  "sub_variedad": {}
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "35"
+                        }
+                      ]
+                    }
+                  }
                 }
               ],
               "upd": "2025-12-19T08:00:00.000Z"
             },
             {
-              "codigo": 771,
+              "codigo": 772,
               "categoria": "Short",
               "nombre": "SHOR5944",
               "carpeta_id": "16zq9shIo9RXVt5-GDFI3qmUH5SnrQzYx",
@@ -72623,7 +72745,7 @@
               "upd": "2025-10-26T07:00:00.000Z"
             },
             {
-              "codigo": 773,
+              "codigo": 774,
               "categoria": "Short",
               "nombre": "SHOR6172",
               "carpeta_id": "1_x7FT3zjUivultBp6t2EQ3P2XvKi20oP",
@@ -72760,7 +72882,7 @@
               "upd": "2026-12-04T08:00:00.000Z"
             },
             {
-              "codigo": 774,
+              "codigo": 775,
               "categoria": "Short",
               "nombre": "SHOR6505",
               "carpeta_id": "1blDPo-ZK9IeuOR3unFBF8vjXCRYKEoVg",
@@ -72985,7 +73107,7 @@
               "upd": "2026-11-18T08:00:00.000Z"
             },
             {
-              "codigo": 775,
+              "codigo": 776,
               "categoria": "Short",
               "nombre": "SHOR6862",
               "carpeta_id": "1W8BGGXN64LuHhPfkWzXnc6bULqqzIDYa",
@@ -73059,7 +73181,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "248",
+                  "valor": "247",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -73175,7 +73297,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "248"
+                          "stock": "247"
                         }
                       ]
                     }
@@ -73185,7 +73307,7 @@
               "upd": "2026-11-30T08:00:00.000Z"
             },
             {
-              "codigo": 776,
+              "codigo": 777,
               "categoria": "Short",
               "nombre": "SHOR6885",
               "carpeta_id": "1lM3clesWWZB6g9UKcUflQ3lxprfsF_fy",
@@ -73243,7 +73365,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "106",
+                  "valor": "105",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -73337,7 +73459,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "106"
+                          "stock": "105"
                         }
                       ]
                     }
@@ -73347,7 +73469,7 @@
               "upd": "2026-12-14T08:00:00.000Z"
             },
             {
-              "codigo": 777,
+              "codigo": 778,
               "categoria": "Short",
               "nombre": "SHOR6965",
               "carpeta_id": "1HDqoOQBXOva8_aB9HGL1ZfZdaFy-vuz9",
@@ -73484,7 +73606,7 @@
               "upd": "2025-10-17T07:00:00.000Z"
             },
             {
-              "codigo": 778,
+              "codigo": 779,
               "categoria": "Short",
               "nombre": "SHOR8180",
               "carpeta_id": "1OwDamA2YudjzgV4O1D_3bDfsW18hCAje",
@@ -73701,7 +73823,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 779,
+              "codigo": 780,
               "categoria": "Short",
               "nombre": "SHOR9090",
               "carpeta_id": "1cyKDqQfrr44nbzGYQGkayw3Vy3DmgdRG",
@@ -73758,7 +73880,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "43",
+                  "valor": "42",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -73797,7 +73919,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "43"
+                          "stock": "42"
                         }
                       ]
                     }
@@ -73807,7 +73929,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 780,
+              "codigo": 781,
               "categoria": "Short",
               "nombre": "SHOR9330",
               "carpeta_id": "1srQHJty5YKduZ8gqzVqZWSP2Dv92LkhS",
@@ -73982,7 +74104,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/sueter.svg",
           "producto": [
             {
-              "codigo": 831,
+              "codigo": 832,
               "categoria": "Sueter",
               "nombre": "SUET1224",
               "carpeta_id": "10kkt5ARSiBOrYYb9iL_Y_Y4wt2m6WR30",
@@ -74165,7 +74287,7 @@
               "upd": "2026-05-08T07:00:00.000Z"
             },
             {
-              "codigo": 833,
+              "codigo": 834,
               "categoria": "Sueter",
               "nombre": "SUET9180",
               "carpeta_id": "1I-VcwxDsN8oeMAmih09C1hf9H41bLYr1",
@@ -74357,7 +74479,7 @@
               "upd": "2026-06-14T07:00:00.000Z"
             },
             {
-              "codigo": 836,
+              "codigo": 837,
               "categoria": "Sueter",
               "nombre": "SWEA1421",
               "carpeta_id": "1-nNa91N8ZUtCc9hkkAU_zvvCB0_qGNL2",
@@ -74452,7 +74574,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 837,
+              "codigo": 838,
               "categoria": "Sueter",
               "nombre": "SWEA2372",
               "carpeta_id": "1a869rgHp2qBCS_rR9jkO6Bw-1WZ73nZW",
@@ -74589,7 +74711,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 838,
+              "codigo": 839,
               "categoria": "Sueter",
               "nombre": "SWEA2502",
               "carpeta_id": "1HwfJ1rQIBwmnN2acZhCr2WapLuYWD7dX",
@@ -74755,7 +74877,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 839,
+              "codigo": 840,
               "categoria": "Sueter",
               "nombre": "SWEA4513",
               "carpeta_id": "1gszEH3upwr5BxFGTbegzMFD5Yd--XGpx",
@@ -74867,7 +74989,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 840,
+              "codigo": 841,
               "categoria": "Sueter",
               "nombre": "SWEA7199",
               "carpeta_id": "1FKB0syP6NXvIB3bFixBmjVm6o-Zkd8TF",
@@ -74965,7 +75087,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 841,
+              "codigo": 842,
               "categoria": "Sueter",
               "nombre": "SWEA7239",
               "carpeta_id": "14yBFXGOucaUILBJaFP_bn_yZhbpP_E0Q",
@@ -75093,7 +75215,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 842,
+              "codigo": 843,
               "categoria": "Sueter",
               "nombre": "SWEA7784",
               "carpeta_id": "1JyBo5vGLqMyMNFfdPDX3A-2gmJxKp2AG",
@@ -75236,7 +75358,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/tapado.svg",
           "producto": [
             {
-              "codigo": 843,
+              "codigo": 844,
               "categoria": "Tapado",
               "nombre": "TAPA2022",
               "carpeta_id": "1h87Lrh1neWIT7C3fNm_PBi_ZIGMGYx8y",
@@ -75378,7 +75500,7 @@
               "upd": "2026-03-03T08:00:00.000Z"
             },
             {
-              "codigo": 845,
+              "codigo": 846,
               "categoria": "Tapado",
               "nombre": "TAPA2273",
               "carpeta_id": "1DPLyfxSu_FJLckQQizHWYinsEpPG_YTz",
@@ -75523,7 +75645,7 @@
               "upd": "2025-08-18T07:00:00.000Z"
             },
             {
-              "codigo": 846,
+              "codigo": 847,
               "categoria": "Tapado",
               "nombre": "TAPA2669",
               "carpeta_id": "1xMoOdNtV5o58lL1iNJo8mfXL82lscM1h",
@@ -75648,7 +75770,7 @@
               "upd": "2026-03-04T08:00:00.000Z"
             },
             {
-              "codigo": 848,
+              "codigo": 849,
               "categoria": "Tapado",
               "nombre": "TAPA2971",
               "carpeta_id": "17hrz935N3g7hlD20F0qxqYNtKzpI1KVv",
@@ -75800,7 +75922,7 @@
               "upd": "2025-08-18T07:00:00.000Z"
             },
             {
-              "codigo": 849,
+              "codigo": 850,
               "categoria": "Tapado",
               "nombre": "TAPA3058",
               "carpeta_id": "1TpEK2_fePT_MnuFsI2L1gl0OaetVFUzs",
@@ -75921,7 +76043,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 850,
+              "codigo": 851,
               "categoria": "Tapado",
               "nombre": "TAPA3445",
               "carpeta_id": "1_1vC1QFek0xLIURK6iNSwj2oPr2SUX5H",
@@ -76149,7 +76271,7 @@
               "upd": "2025-08-23T07:00:00.000Z"
             },
             {
-              "codigo": 851,
+              "codigo": 852,
               "categoria": "Tapado",
               "nombre": "TAPA4761",
               "carpeta_id": "1HQiaun84BvOklv9BTRYTjpERBn0risVh",
@@ -76299,7 +76421,7 @@
               "upd": "2026-06-27T07:00:00.000Z"
             },
             {
-              "codigo": 853,
+              "codigo": 854,
               "categoria": "Tapado",
               "nombre": "TAPA5026",
               "carpeta_id": "1EjleiRMiGjAcucTPDH2S0VbuQ-u6U9Lp",
@@ -76440,7 +76562,7 @@
               "upd": "2025-08-18T07:00:00.000Z"
             },
             {
-              "codigo": 854,
+              "codigo": 855,
               "categoria": "Tapado",
               "nombre": "TAPA5175",
               "carpeta_id": "1GauQCR7OnoDeBIAUvUWVbeYkCnCrtTJt",
@@ -76617,7 +76739,7 @@
               "upd": "2025-08-18T07:00:00.000Z"
             },
             {
-              "codigo": 856,
+              "codigo": 857,
               "categoria": "Tapado",
               "nombre": "TAPA5212",
               "carpeta_id": "1saUwXKOImtwyw39BnVL_HYZ65NUTWFnS",
@@ -76758,7 +76880,7 @@
               "upd": "2025-08-18T07:00:00.000Z"
             },
             {
-              "codigo": 857,
+              "codigo": 858,
               "categoria": "Tapado",
               "nombre": "TAPA5832",
               "carpeta_id": "1JZ6TSNATL8BkxmqFUq6hqRK9Z1KFZ89m",
@@ -76911,7 +77033,7 @@
               "upd": "2025-08-18T07:00:00.000Z"
             },
             {
-              "codigo": 858,
+              "codigo": 859,
               "categoria": "Tapado",
               "nombre": "TAPA6837",
               "carpeta_id": "1bKoLGmPaOOUTp83jyp-_F6BJ6-KUoOhN",
@@ -77040,7 +77162,7 @@
               "upd": "2025-08-26T07:00:00.000Z"
             },
             {
-              "codigo": 859,
+              "codigo": 860,
               "categoria": "Tapado",
               "nombre": "TAPA7255",
               "carpeta_id": "129UDNFoW0ZcPryVvhx8Tw1oloLaK2FN_",
@@ -77147,7 +77269,7 @@
               "upd": "2026-06-29T07:00:00.000Z"
             },
             {
-              "codigo": 860,
+              "codigo": 861,
               "categoria": "Tapado",
               "nombre": "TAPA7532",
               "carpeta_id": "1Oj19s9Et7roSEeLlyneX9JzEfGhd39uk",
@@ -77318,7 +77440,7 @@
               "upd": "2026-06-27T07:00:00.000Z"
             },
             {
-              "codigo": 862,
+              "codigo": 863,
               "categoria": "Tapado",
               "nombre": "TAPA8171",
               "carpeta_id": "1Gt2PQJUAGLyE2lJIulN3pA4u0thAlfL_",
@@ -77469,7 +77591,7 @@
               "upd": "2025-08-26T07:00:00.000Z"
             },
             {
-              "codigo": 863,
+              "codigo": 864,
               "categoria": "Tapado",
               "nombre": "TAPA8174",
               "carpeta_id": "1s6rlsBNKm4MMjn1ZQHDCNwR-ruN4S5bc",
@@ -77619,7 +77741,7 @@
               "upd": "2026-08-08T07:00:00.000Z"
             },
             {
-              "codigo": 865,
+              "codigo": 866,
               "categoria": "Tapado",
               "nombre": "TAPA8271",
               "carpeta_id": "1n6qS4GisIUGpDTB4e_qFTHWZj1A3NPwk",
@@ -80699,7 +80821,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "36",
+                  "valor": "33",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -80749,7 +80871,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "36"
+                          "stock": "33"
                         }
                       ]
                     }
@@ -80766,7 +80888,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "36"
+                          "stock": "33"
                         }
                       ]
                     }
@@ -81380,7 +81502,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "40",
+                  "valor": "37",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -81413,7 +81535,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "40"
+                          "stock": "37"
                         }
                       ]
                     }
@@ -81430,7 +81552,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "40"
+                          "stock": "37"
                         }
                       ]
                     }
@@ -82392,7 +82514,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "134",
+                  "valor": "128",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -82442,7 +82564,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "134"
+                          "stock": "128"
                         }
                       ]
                     }
@@ -82459,7 +82581,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "134"
+                          "stock": "128"
                         }
                       ]
                     }
@@ -90248,7 +90370,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/slip.svg",
           "producto": [
             {
-              "codigo": 781,
+              "codigo": 782,
               "categoria": "Slip",
               "nombre": "SLIP1954",
               "carpeta_id": "1uQMmDjQVtkbGPIHJt0opkeRHvz_GtjDu",
@@ -90382,7 +90504,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 783,
+              "codigo": 784,
               "categoria": "Slip",
               "nombre": "SLIP5394",
               "carpeta_id": "1iV_7kdmnA3vxVAuPFnfhe0uKTwLpToon",
@@ -90520,7 +90642,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 785,
+              "codigo": 786,
               "categoria": "Slip",
               "nombre": "SLIP7424",
               "carpeta_id": "1o1ufaJ3ElqunPW61K-k6JkQgp9B4Q8xD",
@@ -90643,7 +90765,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 787,
+              "codigo": 788,
               "categoria": "Slip",
               "nombre": "SLIP9518",
               "carpeta_id": "1dFuEu6og4LLk2Y49Xwkuv_9AEZIzcJE5",
@@ -90764,7 +90886,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/soquetes.svg",
           "producto": [
             {
-              "codigo": 789,
+              "codigo": 790,
               "categoria": "Soquetes",
               "nombre": "SOQU1278",
               "carpeta_id": "1QUPKqmCLJabWaselFRVFF8uUyRVswo6Y",
@@ -90875,7 +90997,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 791,
+              "codigo": 792,
               "categoria": "Soquetes",
               "nombre": "SOQU1662",
               "carpeta_id": "1YKqrUdtXdQV_O34A05Gu0Ftf1GURFKdS",
@@ -91013,7 +91135,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 792,
+              "codigo": 793,
               "categoria": "Soquetes",
               "nombre": "SOQU2037",
               "carpeta_id": "1mKoySBbSxQeZ7HG09sRs7gTXsXItTxBS",
@@ -91127,7 +91249,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 794,
+              "codigo": 795,
               "categoria": "Soquetes",
               "nombre": "SOQU2614",
               "carpeta_id": "",
@@ -91278,7 +91400,7 @@
               "upd": "2026-04-20T07:00:00.000Z"
             },
             {
-              "codigo": 797,
+              "codigo": 798,
               "categoria": "Soquetes",
               "nombre": "SOQU2696",
               "carpeta_id": "1HaNqDfc_jHMkjpw7Xy72ID8LNQRCDLHQ",
@@ -91409,7 +91531,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 799,
+              "codigo": 800,
               "categoria": "Soquetes",
               "nombre": "SOQU3187",
               "carpeta_id": "19ettq6KtHiz32_ecsLYQrEky0RfNd8S3",
@@ -91506,7 +91628,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 800,
+              "codigo": 801,
               "categoria": "Soquetes",
               "nombre": "SOQU3230",
               "carpeta_id": "1KSdKmFk0220oSw_kcpp5yE636EYIG4i3",
@@ -91621,7 +91743,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 802,
+              "codigo": 803,
               "categoria": "Soquetes",
               "nombre": "SOQU3367",
               "carpeta_id": "1DFX88Flu7FiVNPHJB1LTmA-ZpNJ4VvK0",
@@ -91754,7 +91876,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 804,
+              "codigo": 805,
               "categoria": "Soquetes",
               "nombre": "SOQU3841",
               "carpeta_id": "1c8th-gjhjMfyUMcV34OHSWypnyorbmSM",
@@ -91891,7 +92013,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 805,
+              "codigo": 806,
               "categoria": "Soquetes",
               "nombre": "SOQU4227",
               "carpeta_id": "1Q2aGpsfaZY_cCzUzMVGz6K6LFboLeDlA",
@@ -92034,7 +92156,7 @@
               "upd": "2026-11-04T08:00:00.000Z"
             },
             {
-              "codigo": 808,
+              "codigo": 809,
               "categoria": "Soquetes",
               "nombre": "SOQU4334",
               "carpeta_id": "1u0eIl38xIUSIAzs5AO59GUAQgRviCPbV",
@@ -92134,7 +92256,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 809,
+              "codigo": 810,
               "categoria": "Soquetes",
               "nombre": "SOQU4736",
               "carpeta_id": "1Rn4qhB7wKe-4zDLFazRVYp43U5O0mvix",
@@ -92249,7 +92371,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 811,
+              "codigo": 812,
               "categoria": "Soquetes",
               "nombre": "SOQU4890",
               "carpeta_id": "1vqVkUD8u-0AOOsA10nhsBPNMfc_S3xVZ",
@@ -92390,7 +92512,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 812,
+              "codigo": 813,
               "categoria": "Soquetes",
               "nombre": "SOQU5933",
               "carpeta_id": "1dZFcj8GTWTCtCLha4g-a_ZBxIeH0EjHf",
@@ -92521,7 +92643,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 814,
+              "codigo": 815,
               "categoria": "Soquetes",
               "nombre": "SOQU6543",
               "carpeta_id": "1IcSwQlBDk5ka46-Um50UWCFOtx-GLUTq",
@@ -92660,7 +92782,7 @@
               "upd": "2026-09-30T07:00:00.000Z"
             },
             {
-              "codigo": 817,
+              "codigo": 818,
               "categoria": "Soquetes",
               "nombre": "SOQU6844",
               "carpeta_id": "1YX1soAgwzyYouHYCp5r8rLkNUEa_GaWj",
@@ -92755,7 +92877,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 819,
+              "codigo": 820,
               "categoria": "Soquetes",
               "nombre": "SOQU6875",
               "carpeta_id": "1SKwqQviNx092vyoIIpe-rzKldH_cSBF4",
@@ -92886,7 +93008,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 821,
+              "codigo": 822,
               "categoria": "Soquetes",
               "nombre": "SOQU6985",
               "carpeta_id": "1-zabU4_ypEVzlbSJCPQ4rJQeXc-d01Sx",
@@ -93042,7 +93164,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 822,
+              "codigo": 823,
               "categoria": "Soquetes",
               "nombre": "SOQU7018",
               "carpeta_id": "1pfsgK7l1QbntsO5J-YsVDL4VqntWNMjZ",
@@ -93178,7 +93300,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 823,
+              "codigo": 824,
               "categoria": "Soquetes",
               "nombre": "SOQU7019",
               "carpeta_id": "1X0yzYLdPwL4mlDgIRoXqqBOEbv-dqWux",
@@ -93319,7 +93441,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 824,
+              "codigo": 825,
               "categoria": "Soquetes",
               "nombre": "SOQU7897",
               "carpeta_id": "1gaCw3uqUAK4iR7ASX02gw1gdyoizkdWJ",
@@ -93416,7 +93538,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 825,
+              "codigo": 826,
               "categoria": "Soquetes",
               "nombre": "SOQU8534",
               "carpeta_id": "1mG1RD97lQTQMwUieVbiP39DzBioB7MNs",
@@ -93544,7 +93666,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 826,
+              "codigo": 827,
               "categoria": "Soquetes",
               "nombre": "SOQU8547",
               "carpeta_id": "1svuK-8UP5twfmp86vHbx2aEGK9qUj466",
@@ -93675,7 +93797,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 828,
+              "codigo": 829,
               "categoria": "Soquetes",
               "nombre": "SOQU8706",
               "carpeta_id": "17n3jKy6uHUzsC00-D5k3Adn9MjFvLB7X",
@@ -93806,7 +93928,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 830,
+              "codigo": 831,
               "categoria": "Soquetes",
               "nombre": "SOQU9376",
               "carpeta_id": "1kmLc8MNcrQ7C4ZWplKpAxnZMkuq9kPf-",
@@ -93901,7 +94023,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/top.svg",
           "producto": [
             {
-              "codigo": 866,
+              "codigo": 867,
               "categoria": "Top",
               "nombre": "TOP2036",
               "carpeta_id": "1mAHBvrNpN15VH4M-BXYI51ubylJUQs1P",
@@ -93994,7 +94116,7 @@
               "upd": "2025-10-26T07:00:00.000Z"
             },
             {
-              "codigo": 868,
+              "codigo": 869,
               "categoria": "Top",
               "nombre": "TOP3532",
               "carpeta_id": "17XyffOqod383JBC3MRDzP5f9TkcuWKq4",
@@ -94087,7 +94209,7 @@
               "upd": "2025-10-26T07:00:00.000Z"
             },
             {
-              "codigo": 870,
+              "codigo": 871,
               "categoria": "Top",
               "nombre": "TOP4556",
               "carpeta_id": "1VZaGFajDPvhrwsiYIx4cs4UdQRLe2RGT",
@@ -94180,7 +94302,7 @@
               "upd": "2025-10-26T07:00:00.000Z"
             },
             {
-              "codigo": 872,
+              "codigo": 873,
               "categoria": "Top",
               "nombre": "TOP8032",
               "carpeta_id": "1VA7tBaQOlZXMdnUVoNQ0dQMkCwZoewzF",
@@ -94273,7 +94395,7 @@
               "upd": "2025-10-26T07:00:00.000Z"
             },
             {
-              "codigo": 874,
+              "codigo": 875,
               "categoria": "Top",
               "nombre": "TOP9427",
               "carpeta_id": "14cFi7Yt9ln_4MxYBv0hifpQmyc0Mmgpk",
@@ -94373,7 +94495,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/vedetina.svg",
           "producto": [
             {
-              "codigo": 876,
+              "codigo": 877,
               "categoria": "Vedetina",
               "nombre": "VEDE1235",
               "carpeta_id": "1uv3ZeK9_f47RbfSQu5Ry5ZODcXcEcnNh",
@@ -94466,7 +94588,7 @@
               "upd": "2025-10-26T07:00:00.000Z"
             },
             {
-              "codigo": 878,
+              "codigo": 879,
               "categoria": "Vedetina",
               "nombre": "VEDE1475",
               "carpeta_id": "188RyuECyFf-DwYynwv1GnGotvl542eH2",
@@ -94559,7 +94681,7 @@
               "upd": "2025-10-26T07:00:00.000Z"
             },
             {
-              "codigo": 880,
+              "codigo": 881,
               "categoria": "Vedetina",
               "nombre": "VEDE2000",
               "carpeta_id": "149xyRmveUuNdpeP1DZyA3YW_sqM9ocST",
@@ -94694,7 +94816,7 @@
               "upd": "2025-08-05T07:00:00.000Z"
             },
             {
-              "codigo": 881,
+              "codigo": 882,
               "categoria": "Vedetina",
               "nombre": "VEDE9652",
               "carpeta_id": "1kkch7ej_0IpZyM5lvVCVrp-lM1JW_e2p",
@@ -94825,5 +94947,5 @@
     "banco": "MercadoPago"
   },
   "aplicar_marca_agua": false,
-  "timestamp_ms": 1797957855112
+  "timestamp_ms": 1797973179143
 }
