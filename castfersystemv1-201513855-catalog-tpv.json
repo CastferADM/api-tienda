@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T03:42:52.645Z",
-  "timestamp_ms": 1797911277417,
+  "generated_at": "2026-12-22T07:57:54.880Z",
+  "timestamp_ms": 1797926360022,
   "stores": {
     "CASTFER": {
       "name": "CASTFER",
@@ -8709,7 +8709,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 87
+          "stock": 83
         },
         {
           "variation_id": "CAMP6429-Surtido-Surtido-JM MAYORISTA",
@@ -14167,8 +14167,8 @@
           "variedad_id": "JOGG1348-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -14177,8 +14177,8 @@
           "variedad_id": "JOGG1348-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -15220,8 +15220,8 @@
           "variedad_id": "JOGG4505-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -15230,8 +15230,8 @@
           "variedad_id": "JOGG4505-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         },
@@ -15240,10 +15240,10 @@
           "variedad_id": "JOGG4505-Media-Docena",
           "nombre": "Media-Docena",
           "variedad": "Media-Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-12-04T08:00:00.000Z",
@@ -15890,7 +15890,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": 120
         },
         {
           "variation_id": "JOGG6891-Surtido-Surtido-JM MAYORISTA",
@@ -17461,16 +17461,6 @@
           "precio_unitario": 26000,
           "cantidad_minima": 12,
           "visible": false
-        },
-        {
-          "id": "PANT1477-Curva",
-          "variedad_id": "PANT1477-Curva",
-          "nombre": "Curva",
-          "variedad": "Curva",
-          "precio": 0,
-          "precio_unitario": 0,
-          "cantidad_minima": 3,
-          "visible": false
         }
       ],
       "lastUpdate": "2026-10-29T07:00:00.000Z",
@@ -17958,7 +17948,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 30
+          "stock": 18
         },
         {
           "variation_id": "PANT2685-Surtido-Surtido-JM MAYORISTA",
@@ -17987,7 +17977,7 @@
           "precio": 26000,
           "precio_unitario": 26000,
           "cantidad_minima": 12,
-          "visible": false
+          "visible": true
         }
       ],
       "lastUpdate": "2026-10-29T07:00:00.000Z",
@@ -18447,7 +18437,7 @@
           "visible": true
         }
       ],
-      "lastUpdate": "2026-07-17T07:00:00.000Z",
+      "lastUpdate": "2026-12-22T08:00:00.000Z",
       "fecha_creacion": ""
     },
     {
@@ -18898,8 +18888,8 @@
           "variedad_id": "PANT6124-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -18908,8 +18898,8 @@
           "variedad_id": "PANT6124-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -19913,8 +19903,8 @@
           "variedad_id": "PANT9067-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 28000,
+          "precio_unitario": 28000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -43642,8 +43632,8 @@
           "variedad_id": "PANT4185-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -43652,8 +43642,8 @@
           "variedad_id": "PANT4185-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         },
@@ -43662,8 +43652,8 @@
           "variedad_id": "PANT4185-Media-Docena",
           "nombre": "Media-Docena",
           "variedad": "Media-Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 6,
           "visible": true
         }
@@ -43896,8 +43886,8 @@
           "variedad_id": "PANT3385-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -43906,8 +43896,8 @@
           "variedad_id": "PANT3385-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         },
@@ -43916,10 +43906,10 @@
           "variedad_id": "PANT3385-Media-Docena",
           "nombre": "Media-Docena",
           "variedad": "Media-Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-08-04T07:00:00.000Z",
@@ -45342,13 +45332,13 @@
           "variedad_id": "PANT7825-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 28000,
+          "precio_unitario": 28000,
           "cantidad_minima": 12,
           "visible": true
         }
       ],
-      "lastUpdate": "2026-08-22T07:00:00.000Z",
+      "lastUpdate": "2026-12-22T08:00:00.000Z",
       "fecha_creacion": ""
     },
     {
@@ -46399,8 +46389,8 @@
           "variedad_id": "PANT3327-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 28000,
+          "precio_unitario": 28000,
           "cantidad_minima": 12,
           "visible": false
         }
@@ -46856,8 +46846,8 @@
           "variedad_id": "PANT3853-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 40000,
-          "precio_unitario": 40000,
+          "precio": 42000,
+          "precio_unitario": 42000,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -46866,8 +46856,8 @@
           "variedad_id": "PANT3853-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 30000,
-          "precio_unitario": 30000,
+          "precio": 32000,
+          "precio_unitario": 32000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -46917,8 +46907,8 @@
           "variedad_id": "PANT9505-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -46927,8 +46917,8 @@
           "variedad_id": "PANT9505-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -48542,8 +48532,8 @@
           "variedad_id": "JOGG4417-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -48552,8 +48542,8 @@
           "variedad_id": "JOGG4417-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 25000,
-          "precio_unitario": 25000,
+          "precio": 26000,
+          "precio_unitario": 26000,
           "cantidad_minima": 12,
           "visible": true
         },
@@ -48562,10 +48552,10 @@
           "variedad_id": "JOGG4417-Media-Docena",
           "nombre": "Media-Docena",
           "variedad": "Media-Docena",
-          "precio": 25000,
-          "precio_unitario": 25000,
+          "precio": 26000,
+          "precio_unitario": 26000,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-08-24T07:00:00.000Z",
@@ -48674,8 +48664,8 @@
           "variedad_id": "JOGG1583-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -48684,8 +48674,8 @@
           "variedad_id": "JOGG1583-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -48806,8 +48796,8 @@
           "variedad_id": "PANT7942-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 28000,
+          "precio_unitario": 28000,
           "cantidad_minima": 12,
           "visible": true
         },
@@ -48816,8 +48806,8 @@
           "variedad_id": "PANT7942-Media-Docena",
           "nombre": "Media-Docena",
           "variedad": "Media-Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 28000,
+          "precio_unitario": 28000,
           "cantidad_minima": 6,
           "visible": true
         }
@@ -49460,7 +49450,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 55
+          "stock": 52
         },
         {
           "variation_id": "CAMP7457-Surtido-Surtido-JM MAYORISTA",
@@ -49537,8 +49527,8 @@
           "variedad_id": "PANT8093-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -49547,8 +49537,8 @@
           "variedad_id": "PANT8093-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 25000,
-          "precio_unitario": 25000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -49913,8 +49903,8 @@
           "variedad_id": "PANT3690-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -49923,8 +49913,8 @@
           "variedad_id": "PANT3690-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -50035,8 +50025,8 @@
           "variedad_id": "JOGG4674-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -50045,8 +50035,8 @@
           "variedad_id": "JOGG4674-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -50523,8 +50513,8 @@
           "variedad_id": "JOGG7630-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -50594,8 +50584,8 @@
           "variedad_id": "PANT2955-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 27000,
-          "precio_unitario": 27000,
+          "precio": 28000,
+          "precio_unitario": 28000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -50892,8 +50882,8 @@
           "variedad_id": "JOGG2672-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -50902,8 +50892,8 @@
           "variedad_id": "JOGG2672-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -51075,18 +51065,18 @@
           "variedad_id": "PANT9923-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "PANT9923-Docena",
           "variedad_id": "PANT9923-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -52682,7 +52672,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 11
+          "stock": 8
         },
         {
           "variation_id": "CAMP1160-Surtido-Surtido-JM MAYORISTA",
@@ -53663,8 +53653,8 @@
           "variedad_id": "JOGG7797-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 32000,
-          "precio_unitario": 32000,
+          "precio": 34000,
+          "precio_unitario": 34000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -53673,8 +53663,8 @@
           "variedad_id": "JOGG7797-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -53785,8 +53775,8 @@
           "variedad_id": "BERM5732-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 25000,
-          "precio_unitario": 25000,
+          "precio": 26000,
+          "precio_unitario": 26000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -53795,8 +53785,8 @@
           "variedad_id": "BERM5732-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 19000,
-          "precio_unitario": 19000,
+          "precio": 20000,
+          "precio_unitario": 20000,
           "cantidad_minima": 12,
           "visible": true
         }
@@ -54581,7 +54571,7 @@
       "category": "Pantalon",
       "categoryName": "Pantalon",
       "parentCategory": "INDUMENTARIA",
-      "brand": "HLM",
+      "brand": "HENGLUMAO",
       "gender": "Hombre",
       "season": "SIN-TEMPORADA",
       "style": "Liso",
@@ -54622,13 +54612,13 @@
           "variedad_id": "PANT8145-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 26000,
-          "precio_unitario": 26000,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
           "visible": true
         }
       ],
-      "lastUpdate": "2026-12-04T08:00:00.000Z",
+      "lastUpdate": "2026-12-22T08:00:00.000Z",
       "fecha_creacion": ""
     },
     {
@@ -54998,8 +54988,8 @@
           "variedad_id": "SHOR6172-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 15000,
-          "precio_unitario": 15000,
+          "precio": 17000,
+          "precio_unitario": 17000,
           "cantidad_minima": 1,
           "visible": false
         },
@@ -56089,7 +56079,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 93
+          "stock": 81
         },
         {
           "variation_id": "BERM2436-Surtido-Surtido-JM MAYORISTA",
@@ -56115,93 +56105,12 @@
       "fecha_creacion": ""
     },
     {
-      "id": "BERM8816",
-      "sku": "BK31116",
-      "secondarySku": "BK31116",
-      "model": "cargo veraniego v2",
-      "name": "cargo veraniego v2",
-      "price": 17000,
-      "minor_surcharge": 0,
-      "category": "Bermuda",
-      "categoryName": "Bermuda",
-      "parentCategory": "INDUMENTARIA",
-      "brand": "YD",
-      "gender": "Hombre",
-      "season": "SIN-TEMPORADA",
-      "style": "Liso",
-      "material": "Algodon",
-      "ageGroup": "Adulto",
-      "sizes": "Surtido,38,40,42,44,46,48",
-      "colors": "Surtido,Negro,Azul marino,Verde Militar,Gris,Gris claro",
-      "image": "",
-      "variations": [
-        {
-          "variation_id": "BERM8816-Surtido-Surtido-CASTFER",
-          "store_id": "CASTFER",
-          "color": "Surtido",
-          "size": "Surtido",
-          "stock": 0
-        },
-        {
-          "variation_id": "BERM8816-Surtido-Surtido-JM MAYORISTA",
-          "store_id": "JM MAYORISTA",
-          "color": "Surtido",
-          "size": "Surtido",
-          "stock": 0
-        }
-      ],
-      "prices": [
-        {
-          "id": "BERM8816-Menor",
-          "variedad_id": "BERM8816-Menor",
-          "nombre": "Menor",
-          "variedad": "Menor",
-          "precio": 34000,
-          "precio_unitario": 34000,
-          "cantidad_minima": 1,
-          "visible": false
-        },
-        {
-          "id": "BERM8816-Docena",
-          "variedad_id": "BERM8816-Docena",
-          "nombre": "Docena",
-          "variedad": "Docena",
-          "precio": 25500,
-          "precio_unitario": 25500,
-          "cantidad_minima": 12,
-          "visible": true
-        },
-        {
-          "id": "BERM8816-Curva",
-          "variedad_id": "BERM8816-Curva",
-          "nombre": "Curva",
-          "variedad": "Curva",
-          "precio": 25500,
-          "precio_unitario": 25500,
-          "cantidad_minima": 6,
-          "visible": true
-        },
-        {
-          "id": "BERM8816-Media-Docena",
-          "variedad_id": "BERM8816-Media-Docena",
-          "nombre": "Media-Docena",
-          "variedad": "Media-Docena",
-          "precio": 25500,
-          "precio_unitario": 25500,
-          "cantidad_minima": 6,
-          "visible": true
-        }
-      ],
-      "lastUpdate": "2026-12-19T08:00:00.000Z",
-      "fecha_creacion": ""
-    },
-    {
       "id": "BERM4603",
       "sku": "DK31116",
       "secondarySku": "DK31116",
       "model": "Cargo veraniego talle especial",
       "name": "Cargo veraniego talle especial",
-      "price": 0,
+      "price": 12800,
       "minor_surcharge": 0,
       "category": "Bermuda",
       "categoryName": "Bermuda",
@@ -56247,19 +56156,9 @@
           "variedad_id": "BERM4603-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 0,
-          "precio_unitario": 0,
+          "precio": 22000,
+          "precio_unitario": 22000,
           "cantidad_minima": 12,
-          "visible": true
-        },
-        {
-          "id": "BERM4603-Curva",
-          "variedad_id": "BERM4603-Curva",
-          "nombre": "Curva",
-          "variedad": "Curva",
-          "precio": 0,
-          "precio_unitario": 0,
-          "cantidad_minima": 6,
           "visible": true
         },
         {
@@ -56267,13 +56166,13 @@
           "variedad_id": "BERM4603-Media-Docena",
           "nombre": "Media-Docena",
           "variedad": "Media-Docena",
-          "precio": 0,
-          "precio_unitario": 0,
+          "precio": 22000,
+          "precio_unitario": 22000,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
-      "lastUpdate": "2026-12-20T08:00:00.000Z",
+      "lastUpdate": "2026-12-22T08:00:00.000Z",
       "fecha_creacion": ""
     },
     {
@@ -56282,12 +56181,12 @@
       "secondarySku": "J1013",
       "model": "GASTADO OVER FLY",
       "name": "GASTADO OVER FLY",
-      "price": 15000,
+      "price": 18000,
       "minor_surcharge": 0,
       "category": "Conjuntoo",
       "categoryName": "Conjuntoo",
       "parentCategory": "INDUMENTARIA",
-      "brand": "YD",
+      "brand": "KNUP",
       "gender": "Hombre",
       "season": "VERANO",
       "style": "Liso",
@@ -56302,7 +56201,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": 144
         },
         {
           "variation_id": "CONJ4057-Surtido-Surtido-JM MAYORISTA",
@@ -56328,8 +56227,8 @@
           "variedad_id": "CONJ4057-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 22500,
-          "precio_unitario": 22500,
+          "precio": 28000,
+          "precio_unitario": 28000,
           "cantidad_minima": 12,
           "visible": true
         },
@@ -56338,13 +56237,13 @@
           "variedad_id": "CONJ4057-Media-Docena",
           "nombre": "Media-Docena",
           "variedad": "Media-Docena",
-          "precio": 22500,
-          "precio_unitario": 22500,
+          "precio": 28000,
+          "precio_unitario": 28000,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
-      "lastUpdate": "2026-12-21T08:00:00.000Z",
+      "lastUpdate": "2026-12-22T08:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -122487,8 +122386,8 @@
         "variedad_id": "JOGG1348-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -122497,8 +122396,8 @@
         "variedad_id": "JOGG1348-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -122509,8 +122408,8 @@
         "variedad_id": "JOGG1583-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -122519,8 +122418,8 @@
         "variedad_id": "JOGG1583-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -122769,8 +122668,8 @@
         "variedad_id": "JOGG2672-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -122779,8 +122678,8 @@
         "variedad_id": "JOGG2672-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -123019,8 +122918,8 @@
         "variedad_id": "JOGG4417-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -123029,8 +122928,8 @@
         "variedad_id": "JOGG4417-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 25000,
-        "precio_unitario": 25000,
+        "precio": 26000,
+        "precio_unitario": 26000,
         "cantidad_minima": 12,
         "visible": true
       },
@@ -123039,10 +122938,10 @@
         "variedad_id": "JOGG4417-Media-Docena",
         "nombre": "Media-Docena",
         "variedad": "Media-Docena",
-        "precio": 25000,
-        "precio_unitario": 25000,
+        "precio": 26000,
+        "precio_unitario": 26000,
         "cantidad_minima": 6,
-        "visible": true
+        "visible": false
       }
     ],
     "JOGG4505": [
@@ -123051,8 +122950,8 @@
         "variedad_id": "JOGG4505-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -123061,8 +122960,8 @@
         "variedad_id": "JOGG4505-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       },
@@ -123071,10 +122970,10 @@
         "variedad_id": "JOGG4505-Media-Docena",
         "nombre": "Media-Docena",
         "variedad": "Media-Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 6,
-        "visible": true
+        "visible": false
       }
     ],
     "JOGG4575": [
@@ -123137,8 +123036,8 @@
         "variedad_id": "JOGG4674-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -123147,8 +123046,8 @@
         "variedad_id": "JOGG4674-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -123323,8 +123222,8 @@
         "variedad_id": "JOGG7630-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -124729,16 +124628,6 @@
         "precio_unitario": 26000,
         "cantidad_minima": 12,
         "visible": false
-      },
-      {
-        "id": "PANT1477-Curva",
-        "variedad_id": "PANT1477-Curva",
-        "nombre": "Curva",
-        "variedad": "Curva",
-        "precio": 0,
-        "precio_unitario": 0,
-        "cantidad_minima": 3,
-        "visible": false
       }
     ],
     "PANT1507": [
@@ -125034,7 +124923,7 @@
         "precio": 26000,
         "precio_unitario": 26000,
         "cantidad_minima": 12,
-        "visible": false
+        "visible": true
       }
     ],
     "PANT2728": [
@@ -125151,8 +125040,8 @@
         "variedad_id": "PANT2955-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 27000,
-        "precio_unitario": 27000,
+        "precio": 28000,
+        "precio_unitario": 28000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -125261,8 +125150,8 @@
         "variedad_id": "PANT3327-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 28000,
+        "precio_unitario": 28000,
         "cantidad_minima": 12,
         "visible": false
       }
@@ -125295,8 +125184,8 @@
         "variedad_id": "PANT3385-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -125305,8 +125194,8 @@
         "variedad_id": "PANT3385-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       },
@@ -125315,10 +125204,10 @@
         "variedad_id": "PANT3385-Media-Docena",
         "nombre": "Media-Docena",
         "variedad": "Media-Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 6,
-        "visible": true
+        "visible": false
       }
     ],
     "PANT3491": [
@@ -125339,8 +125228,8 @@
         "variedad_id": "PANT3690-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -125349,8 +125238,8 @@
         "variedad_id": "PANT3690-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -125361,8 +125250,8 @@
         "variedad_id": "PANT3853-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 40000,
-        "precio_unitario": 40000,
+        "precio": 42000,
+        "precio_unitario": 42000,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -125371,8 +125260,8 @@
         "variedad_id": "PANT3853-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 30000,
-        "precio_unitario": 30000,
+        "precio": 32000,
+        "precio_unitario": 32000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -125405,8 +125294,8 @@
         "variedad_id": "PANT4185-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -125415,8 +125304,8 @@
         "variedad_id": "PANT4185-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       },
@@ -125425,8 +125314,8 @@
         "variedad_id": "PANT4185-Media-Docena",
         "nombre": "Media-Docena",
         "variedad": "Media-Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 6,
         "visible": true
       }
@@ -125853,8 +125742,8 @@
         "variedad_id": "PANT6124-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -125863,8 +125752,8 @@
         "variedad_id": "PANT6124-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -126017,8 +125906,8 @@
         "variedad_id": "PANT7825-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 28000,
+        "precio_unitario": 28000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -126039,8 +125928,8 @@
         "variedad_id": "PANT7942-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 28000,
+        "precio_unitario": 28000,
         "cantidad_minima": 12,
         "visible": true
       },
@@ -126049,8 +125938,8 @@
         "variedad_id": "PANT7942-Media-Docena",
         "nombre": "Media-Docena",
         "variedad": "Media-Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 28000,
+        "precio_unitario": 28000,
         "cantidad_minima": 6,
         "visible": true
       }
@@ -126083,8 +125972,8 @@
         "variedad_id": "PANT8093-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -126093,8 +125982,8 @@
         "variedad_id": "PANT8093-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 25000,
-        "precio_unitario": 25000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -126337,8 +126226,8 @@
         "variedad_id": "PANT9067-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 28000,
+        "precio_unitario": 28000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -126381,8 +126270,8 @@
         "variedad_id": "PANT9505-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -126391,8 +126280,8 @@
         "variedad_id": "PANT9505-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -126501,18 +126390,18 @@
         "variedad_id": "PANT9923-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "PANT9923-Docena",
         "variedad_id": "PANT9923-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -129373,8 +129262,8 @@
         "variedad_id": "JOGG7797-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 32000,
-        "precio_unitario": 32000,
+        "precio": 34000,
+        "precio_unitario": 34000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -129383,8 +129272,8 @@
         "variedad_id": "JOGG7797-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -129417,8 +129306,8 @@
         "variedad_id": "BERM5732-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 25000,
-        "precio_unitario": 25000,
+        "precio": 26000,
+        "precio_unitario": 26000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -129427,8 +129316,8 @@
         "variedad_id": "BERM5732-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 19000,
-        "precio_unitario": 19000,
+        "precio": 20000,
+        "precio_unitario": 20000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -129733,8 +129622,8 @@
         "variedad_id": "PANT8145-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 26000,
-        "precio_unitario": 26000,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
         "visible": true
       }
@@ -129875,8 +129764,8 @@
         "variedad_id": "SHOR6172-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 15000,
-        "precio_unitario": 15000,
+        "precio": 17000,
+        "precio_unitario": 17000,
         "cantidad_minima": 1,
         "visible": false
       },
@@ -130325,48 +130214,6 @@
         "visible": false
       }
     ],
-    "BERM8816": [
-      {
-        "id": "BERM8816-Menor",
-        "variedad_id": "BERM8816-Menor",
-        "nombre": "Menor",
-        "variedad": "Menor",
-        "precio": 34000,
-        "precio_unitario": 34000,
-        "cantidad_minima": 1,
-        "visible": false
-      },
-      {
-        "id": "BERM8816-Docena",
-        "variedad_id": "BERM8816-Docena",
-        "nombre": "Docena",
-        "variedad": "Docena",
-        "precio": 25500,
-        "precio_unitario": 25500,
-        "cantidad_minima": 12,
-        "visible": true
-      },
-      {
-        "id": "BERM8816-Curva",
-        "variedad_id": "BERM8816-Curva",
-        "nombre": "Curva",
-        "variedad": "Curva",
-        "precio": 25500,
-        "precio_unitario": 25500,
-        "cantidad_minima": 6,
-        "visible": true
-      },
-      {
-        "id": "BERM8816-Media-Docena",
-        "variedad_id": "BERM8816-Media-Docena",
-        "nombre": "Media-Docena",
-        "variedad": "Media-Docena",
-        "precio": 25500,
-        "precio_unitario": 25500,
-        "cantidad_minima": 6,
-        "visible": true
-      }
-    ],
     "BERM4603": [
       {
         "id": "BERM4603-Menor",
@@ -130383,19 +130230,9 @@
         "variedad_id": "BERM4603-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 0,
-        "precio_unitario": 0,
+        "precio": 22000,
+        "precio_unitario": 22000,
         "cantidad_minima": 12,
-        "visible": true
-      },
-      {
-        "id": "BERM4603-Curva",
-        "variedad_id": "BERM4603-Curva",
-        "nombre": "Curva",
-        "variedad": "Curva",
-        "precio": 0,
-        "precio_unitario": 0,
-        "cantidad_minima": 6,
         "visible": true
       },
       {
@@ -130403,10 +130240,10 @@
         "variedad_id": "BERM4603-Media-Docena",
         "nombre": "Media-Docena",
         "variedad": "Media-Docena",
-        "precio": 0,
-        "precio_unitario": 0,
+        "precio": 22000,
+        "precio_unitario": 22000,
         "cantidad_minima": 6,
-        "visible": true
+        "visible": false
       }
     ],
     "CONJ4057": [
@@ -130425,8 +130262,8 @@
         "variedad_id": "CONJ4057-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 22500,
-        "precio_unitario": 22500,
+        "precio": 28000,
+        "precio_unitario": 28000,
         "cantidad_minima": 12,
         "visible": true
       },
@@ -130435,10 +130272,10 @@
         "variedad_id": "CONJ4057-Media-Docena",
         "nombre": "Media-Docena",
         "variedad": "Media-Docena",
-        "precio": 22500,
-        "precio_unitario": 22500,
+        "precio": 28000,
+        "precio_unitario": 28000,
         "cantidad_minima": 6,
-        "visible": true
+        "visible": false
       }
     ]
   },
