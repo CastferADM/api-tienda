@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T20:25:11.901Z",
-  "timestamp_ms": 1798748841423,
+  "generated_at": "2027-01-02T13:55:26.581Z",
+  "timestamp_ms": 1798898272268,
   "stores": {
     "CASTFER": {
       "name": "CASTFER",
@@ -1048,7 +1048,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 108
+          "stock": 107
         },
         {
           "variation_id": "BERM1654-Surtido-Surtido-JM MAYORISTA",
@@ -1241,7 +1241,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 28
+          "stock": 22
         },
         {
           "variation_id": "BERM2040-Surtido-Surtido-JM MAYORISTA",
@@ -4266,7 +4266,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 13
+          "stock": 11
         },
         {
           "variation_id": "CAMI5885-Surtido-Surtido-JM MAYORISTA",
@@ -17146,7 +17146,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 7366
+          "stock": 7362
         },
         {
           "variation_id": "OFER4741-Surtido-Surtido-JM MAYORISTA",
@@ -20940,7 +20940,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 261
+          "stock": 260
         },
         {
           "variation_id": "REME3620-Surtido-Surtido-JM MAYORISTA",
@@ -21123,7 +21123,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 206
+          "stock": 202
         },
         {
           "variation_id": "REME4798-Surtido-Surtido-JM MAYORISTA",
@@ -22048,7 +22048,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 1
+          "stock": -5
         },
         {
           "variation_id": "SHOR2847-Surtido-Surtido-JM MAYORISTA",
@@ -49633,7 +49633,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 164
+          "stock": 160
         },
         {
           "variation_id": "REME3522-Surtido-Surtido-JM MAYORISTA",
@@ -50314,7 +50314,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 1
+          "stock": 0
         },
         {
           "variation_id": "REME9053-Surtido-Surtido-JM MAYORISTA",
@@ -51981,7 +51981,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 19
+          "stock": 18
         },
         {
           "variation_id": "CHOM2790-Surtido-Surtido-JM MAYORISTA",
@@ -52865,7 +52865,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 66
+          "stock": 65
         },
         {
           "variation_id": "CHOM9266-Surtido-Surtido-JM MAYORISTA",
@@ -53312,7 +53312,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 230
+          "stock": 229
         },
         {
           "variation_id": "PANT7897-Surtido-Surtido-JM MAYORISTA",
@@ -54586,7 +54586,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 100
+          "stock": 99
         },
         {
           "variation_id": "PANT8145-Surtido-Surtido-JM MAYORISTA",
@@ -54779,7 +54779,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 18
+          "stock": 17
         },
         {
           "variation_id": "BERM6004-Surtido-Surtido-JM MAYORISTA",
@@ -55165,7 +55165,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 95
+          "stock": 94
         },
         {
           "variation_id": "BERM2945-Surtido-Surtido-JM MAYORISTA",
@@ -55226,7 +55226,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 15
+          "stock": 13
         },
         {
           "variation_id": "BERM9699-Surtido-Surtido-JM MAYORISTA",
@@ -55287,7 +55287,7 @@
           "store_id": "CASTFER",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 28
+          "stock": 27
         },
         {
           "variation_id": "BERM7348-Surtido-Surtido-JM MAYORISTA",
@@ -56762,6 +56762,168 @@
         }
       ],
       "lastUpdate": "2026-12-31T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "PANT3686",
+      "sku": "R-723",
+      "secondarySku": "R-723",
+      "model": "Palazo de lino",
+      "name": "Palazo de lino",
+      "price": 7000,
+      "minor_surcharge": 0,
+      "category": "Pantalon",
+      "categoryName": "Pantalon",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "URUS",
+      "gender": "Mujer",
+      "season": "VERANO",
+      "style": "Encofrado",
+      "material": "Lino",
+      "ageGroup": "Adulto",
+      "sizes": "Surtido,M,XL",
+      "colors": "Surtido,Negro",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "PANT3686-Surtido-Surtido-CASTFER",
+          "store_id": "CASTFER",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT3686-Surtido-Surtido-JM MAYORISTA",
+          "store_id": "JM MAYORISTA",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "PANT3686-Menor",
+          "variedad_id": "PANT3686-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 14000,
+          "precio_unitario": 14000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "PANT3686-Docena",
+          "variedad_id": "PANT3686-Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 10500,
+          "precio_unitario": 10500,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "PANT3686-Curva",
+          "variedad_id": "PANT3686-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 10500,
+          "precio_unitario": 10500,
+          "cantidad_minima": 2,
+          "visible": true
+        },
+        {
+          "id": "PANT3686-Media-Docena",
+          "variedad_id": "PANT3686-Media-Docena",
+          "nombre": "Media-Docena",
+          "variedad": "Media-Docena",
+          "precio": 10500,
+          "precio_unitario": 10500,
+          "cantidad_minima": 6,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2027-01-02T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "PANT6830",
+      "sku": "R-744",
+      "secondarySku": "R-744",
+      "model": "palazo deportivo",
+      "name": "palazo deportivo",
+      "price": 12000,
+      "minor_surcharge": 0,
+      "category": "Pantalon",
+      "categoryName": "Pantalon",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "URUS",
+      "gender": "Mujer",
+      "season": "VERANO",
+      "style": "Liso",
+      "material": "Algodon y poliester",
+      "ageGroup": "Adulto",
+      "sizes": "Surtido,M,XL",
+      "colors": "Surtido,Negro,Cian",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "PANT6830-Surtido-Surtido-CASTFER",
+          "store_id": "CASTFER",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "PANT6830-Surtido-Surtido-JM MAYORISTA",
+          "store_id": "JM MAYORISTA",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "PANT6830-Menor",
+          "variedad_id": "PANT6830-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 24000,
+          "precio_unitario": 24000,
+          "cantidad_minima": 1,
+          "visible": false
+        },
+        {
+          "id": "PANT6830-Docena",
+          "variedad_id": "PANT6830-Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "PANT6830-Curva",
+          "variedad_id": "PANT6830-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 2,
+          "visible": true
+        },
+        {
+          "id": "PANT6830-Media-Docena",
+          "variedad_id": "PANT6830-Media-Docena",
+          "nombre": "Media-Docena",
+          "variedad": "Media-Docena",
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 6,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2027-01-02T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -91715,6 +91877,90 @@
         "precio": 13000,
         "precio_unitario": 13000,
         "cantidad_minima": 5,
+        "visible": true
+      }
+    ],
+    "PANT3686": [
+      {
+        "id": "PANT3686-Menor",
+        "variedad_id": "PANT3686-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 14000,
+        "precio_unitario": 14000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "PANT3686-Docena",
+        "variedad_id": "PANT3686-Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 10500,
+        "precio_unitario": 10500,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "PANT3686-Curva",
+        "variedad_id": "PANT3686-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 10500,
+        "precio_unitario": 10500,
+        "cantidad_minima": 2,
+        "visible": true
+      },
+      {
+        "id": "PANT3686-Media-Docena",
+        "variedad_id": "PANT3686-Media-Docena",
+        "nombre": "Media-Docena",
+        "variedad": "Media-Docena",
+        "precio": 10500,
+        "precio_unitario": 10500,
+        "cantidad_minima": 6,
+        "visible": true
+      }
+    ],
+    "PANT6830": [
+      {
+        "id": "PANT6830-Menor",
+        "variedad_id": "PANT6830-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 24000,
+        "precio_unitario": 24000,
+        "cantidad_minima": 1,
+        "visible": false
+      },
+      {
+        "id": "PANT6830-Docena",
+        "variedad_id": "PANT6830-Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "PANT6830-Curva",
+        "variedad_id": "PANT6830-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 2,
+        "visible": true
+      },
+      {
+        "id": "PANT6830-Media-Docena",
+        "variedad_id": "PANT6830-Media-Docena",
+        "nombre": "Media-Docena",
+        "variedad": "Media-Docena",
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 6,
         "visible": true
       }
     ]
